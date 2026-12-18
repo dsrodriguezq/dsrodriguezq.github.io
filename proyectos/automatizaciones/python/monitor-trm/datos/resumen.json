@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-17",
- "valor": 3476.11,
- "variacion_dia_pct": -0.83,
- "variacion_30d_pct": 4.81,
+ "fecha": "2026-12-18",
+ "valor": 3459.43,
+ "variacion_dia_pct": -0.48,
+ "variacion_30d_pct": 4.53,
  "max_52s": 3874.71,
  "min_52s": 3048.12,
  "alerta": false,
- "actualizado": "2026-12-17"
+ "actualizado": "2026-12-18"
 }
