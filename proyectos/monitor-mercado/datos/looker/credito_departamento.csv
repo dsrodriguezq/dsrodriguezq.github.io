@@ -20220,3 +20220,1616 @@ fecha,banco,departamento,pais,tipo,monto_millones,desembolsos,monto_con_tasa_mil
 2026-11-01,Mibanco,Casanare,Colombia,Comercial ordinario,22.7,3,22.7,637.742
 2026-11-01,Mibanco,Casanare,Colombia,Crédito productivo,1550.8,205,1550.8,75895.209
 2026-11-01,Mibanco,Putumayo,Colombia,Crédito productivo,2973.55,340,2973.55,146045.0297
+2026-12-01,AV Villas,Antioquia,Colombia,Comercial ordinario,50999.72,327,50955.22,759886.5326
+2026-12-01,AV Villas,Antioquia,Colombia,Comercial preferencial o corporativo,10769.0,7,10769.0,161988.84
+2026-12-01,AV Villas,Antioquia,Colombia,Consumo,31323.64,2706,24830.97,500264.4182
+2026-12-01,AV Villas,Antioquia,Colombia,Crédito productivo,733.0,6,733.0,11897.4843
+2026-12-01,AV Villas,Antioquia,Colombia,Vivienda,5510.09,23,5510.09,81277.2904
+2026-12-01,AV Villas,Atlántico,Colombia,Comercial ordinario,9181.69,90,9160.74,141375.5272
+2026-12-01,AV Villas,Atlántico,Colombia,Comercial preferencial o corporativo,11661.0,5,11661.0,167157.88
+2026-12-01,AV Villas,Atlántico,Colombia,Consumo,12900.73,1234,10482.14,221778.8234
+2026-12-01,AV Villas,Atlántico,Colombia,Vivienda,2063.67,11,2063.67,25849.2443
+2026-12-01,AV Villas,Bogotá D.C.,Colombia,Comercial ordinario,176145.55,795,175942.41,2625634.5736
+2026-12-01,AV Villas,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,32973.99,24,32973.99,475435.1294
+2026-12-01,AV Villas,Bogotá D.C.,Colombia,Consumo,118282.46,1804,90155.21,1942541.8844
+2026-12-01,AV Villas,Bogotá D.C.,Colombia,Crédito productivo,1596.0,13,1596.0,27297.19
+2026-12-01,AV Villas,Bogotá D.C.,Colombia,Vivienda,13395.6,43,13395.6,192210.1227
+2026-12-01,AV Villas,Bolívar,Colombia,Comercial ordinario,7009.49,51,7003.54,126451.9034
+2026-12-01,AV Villas,Bolívar,Colombia,Consumo,4149.5,475,3582.89,74066.6811
+2026-12-01,AV Villas,Bolívar,Colombia,Vivienda,430.26,2,430.26,4724.9915
+2026-12-01,AV Villas,Boyacá,Colombia,Consumo,2838.99,771,2314.55,48499.7955
+2026-12-01,AV Villas,Boyacá,Colombia,Vivienda,218.3,2,218.3,2711.0
+2026-12-01,AV Villas,Caldas,Colombia,Comercial ordinario,1255.7,11,1255.7,20829.6104
+2026-12-01,AV Villas,Caldas,Colombia,Consumo,3018.75,392,2539.92,49388.1957
+2026-12-01,AV Villas,Caldas,Colombia,Crédito productivo,200.0,1,200.0,2862.0
+2026-12-01,AV Villas,Caquetá,Colombia,Consumo,3757.78,167,3676.5,63029.8086
+2026-12-01,AV Villas,Cauca,Colombia,Comercial ordinario,66.42,1,66.42,1943.5248
+2026-12-01,AV Villas,Cauca,Colombia,Consumo,7322.19,371,6995.05,122032.5671
+2026-12-01,AV Villas,Cauca,Colombia,Crédito productivo,175.0,1,175.0,3055.5
+2026-12-01,AV Villas,Cesar,Colombia,Comercial ordinario,3.63,5,2.78,81.2864
+2026-12-01,AV Villas,Cesar,Colombia,Consumo,3774.95,330,3461.38,67593.6153
+2026-12-01,AV Villas,Córdoba,Colombia,Comercial ordinario,5.75,8,4.67,135.0146
+2026-12-01,AV Villas,Córdoba,Colombia,Consumo,5886.47,364,5621.77,100800.5369
+2026-12-01,AV Villas,Córdoba,Colombia,Crédito productivo,50.0,1,50.0,854.0
+2026-12-01,AV Villas,Cundinamarca,Colombia,Comercial ordinario,11709.52,57,11704.97,155615.0093
+2026-12-01,AV Villas,Cundinamarca,Colombia,Comercial preferencial o corporativo,700.0,1,700.0,10717.0
+2026-12-01,AV Villas,Cundinamarca,Colombia,Consumo,13056.61,2946,10271.33,221324.3485
+2026-12-01,AV Villas,Cundinamarca,Colombia,Crédito productivo,373.0,3,373.0,6159.74
+2026-12-01,AV Villas,Cundinamarca,Colombia,Vivienda,5016.88,29,5016.88,64310.5506
+2026-12-01,AV Villas,Chocó,Colombia,Consumo,264.2,111,248.96,5908.6092
+2026-12-01,AV Villas,Huila,Colombia,Comercial ordinario,4911.09,16,4911.09,69861.448
+2026-12-01,AV Villas,Huila,Colombia,Consumo,5877.15,468,5610.38,103674.6793
+2026-12-01,AV Villas,Huila,Colombia,Vivienda,47.0,1,47.0,695.6
+2026-12-01,AV Villas,La Guajira,Colombia,Consumo,1856.35,198,1780.68,35152.5602
+2026-12-01,AV Villas,Magdalena,Colombia,Comercial ordinario,2888.98,5,2888.98,42823.5746
+2026-12-01,AV Villas,Magdalena,Colombia,Consumo,1701.42,306,1460.49,30143.3133
+2026-12-01,AV Villas,Magdalena,Colombia,Crédito productivo,50.0,1,50.0,867.0
+2026-12-01,AV Villas,Magdalena,Colombia,Vivienda,396.18,2,396.18,6142.5519
+2026-12-01,AV Villas,Meta,Colombia,Comercial ordinario,384.44,2,384.44,11248.5925
+2026-12-01,AV Villas,Meta,Colombia,Consumo,4662.66,506,4269.52,80668.9458
+2026-12-01,AV Villas,Meta,Colombia,Crédito productivo,100.0,1,100.0,1699.0
+2026-12-01,AV Villas,Nariño,Colombia,Comercial ordinario,276.48,9,276.48,5272.9997
+2026-12-01,AV Villas,Nariño,Colombia,Consumo,4453.78,467,3927.64,77044.9979
+2026-12-01,AV Villas,Nariño,Colombia,Vivienda,228.8,2,228.8,3433.8779
+2026-12-01,AV Villas,Norte de Santander,Colombia,Comercial ordinario,1226.98,8,1222.56,24742.5395
+2026-12-01,AV Villas,Norte de Santander,Colombia,Comercial preferencial o corporativo,447.0,1,447.0,8014.71
+2026-12-01,AV Villas,Norte de Santander,Colombia,Consumo,3069.94,421,2707.77,52947.6857
+2026-12-01,AV Villas,Quindío,Colombia,Comercial ordinario,1651.67,6,1650.05,25200.2115
+2026-12-01,AV Villas,Quindío,Colombia,Consumo,4168.63,511,3504.63,66562.8119
+2026-12-01,AV Villas,Quindío,Colombia,Crédito productivo,80.0,1,80.0,1366.4
+2026-12-01,AV Villas,Risaralda,Colombia,Comercial ordinario,15.26,8,15.0,354.6817
+2026-12-01,AV Villas,Risaralda,Colombia,Consumo,4051.01,696,3055.44,66138.3551
+2026-12-01,AV Villas,Santander,Colombia,Comercial ordinario,18855.06,61,18845.92,269068.3792
+2026-12-01,AV Villas,Santander,Colombia,Comercial preferencial o corporativo,1838.0,2,1838.0,27309.44
+2026-12-01,AV Villas,Santander,Colombia,Consumo,6553.81,1158,4670.01,106172.2073
+2026-12-01,AV Villas,Santander,Colombia,Crédito productivo,135.0,1,135.0,1981.8
+2026-12-01,AV Villas,Santander,Colombia,Vivienda,2008.37,10,2008.37,27924.5078
+2026-12-01,AV Villas,Sucre,Colombia,Consumo,2016.0,293,1872.99,36856.4297
+2026-12-01,AV Villas,Sucre,Colombia,Vivienda,70.0,1,70.0,945.0
+2026-12-01,AV Villas,Tolima,Colombia,Comercial ordinario,227.96,7,227.46,3642.3682
+2026-12-01,AV Villas,Tolima,Colombia,Consumo,3749.34,608,3255.7,68243.4528
+2026-12-01,AV Villas,Tolima,Colombia,Vivienda,968.17,7,968.17,12441.7339
+2026-12-01,AV Villas,Valle del Cauca,Colombia,Comercial ordinario,18652.23,171,18616.74,304118.9665
+2026-12-01,AV Villas,Valle del Cauca,Colombia,Comercial preferencial o corporativo,12573.0,4,12573.0,172772.59
+2026-12-01,AV Villas,Valle del Cauca,Colombia,Consumo,32549.47,3120,25272.06,561018.9825
+2026-12-01,AV Villas,Valle del Cauca,Colombia,Crédito productivo,326.0,2,326.0,5180.96
+2026-12-01,AV Villas,Valle del Cauca,Colombia,Vivienda,581.35,5,581.35,8202.4248
+2026-12-01,AV Villas,Arauca,Colombia,Consumo,6.68,12,5.84,169.9333
+2026-12-01,AV Villas,Casanare,Colombia,Comercial ordinario,738.76,5,738.76,10711.9658
+2026-12-01,AV Villas,Casanare,Colombia,Consumo,1237.38,186,1122.04,22347.3633
+2026-12-01,AV Villas,Putumayo,Colombia,Consumo,1.26,4,1.26,36.7134
+2026-12-01,AV Villas,San Andrés,Colombia,Consumo,331.72,127,287.82,7239.6256
+2026-12-01,AV Villas,Amazonas,Colombia,Consumo,2.35,3,2.24,63.5704
+2026-12-01,AV Villas,Guainía,Colombia,Consumo,4.11,12,0.33,9.5161
+2026-12-01,AV Villas,Guaviare,Colombia,Consumo,6.28,6,6.05,176.7313
+2026-12-01,AV Villas,Vaupés,Colombia,Consumo,2.12,3,2.0,58.42
+2026-12-01,AV Villas,Vichada,Colombia,Consumo,0.6,1,0.6,17.526
+2026-12-01,BBVA Colombia,Antioquia,Colombia,Comercial ordinario,93499.18,1132,92584.12,1504952.6574
+2026-12-01,BBVA Colombia,Antioquia,Colombia,Comercial preferencial o corporativo,66672.0,9,66672.0,973526.8
+2026-12-01,BBVA Colombia,Antioquia,Colombia,Consumo,74545.24,5080,57002.09,1346821.5345
+2026-12-01,BBVA Colombia,Antioquia,Colombia,Vivienda,10238.31,44,10238.31,127895.4599
+2026-12-01,BBVA Colombia,Atlántico,Colombia,Comercial ordinario,58441.26,626,57921.93,971187.2769
+2026-12-01,BBVA Colombia,Atlántico,Colombia,Comercial preferencial o corporativo,126495.76,10,126495.76,1692885.808
+2026-12-01,BBVA Colombia,Atlántico,Colombia,Consumo,36370.84,2079,28996.23,725177.7113
+2026-12-01,BBVA Colombia,Atlántico,Colombia,Vivienda,7722.87,32,7722.87,93748.3356
+2026-12-01,BBVA Colombia,Bogotá D.C.,Colombia,Comercial ordinario,875819.98,3962,864607.4,14118903.2102
+2026-12-01,BBVA Colombia,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,278314.61,31,278314.61,4175532.8451
+2026-12-01,BBVA Colombia,Bogotá D.C.,Colombia,Comercial tesoreria,27891.54,3,27891.54,409209.4114
+2026-12-01,BBVA Colombia,Bogotá D.C.,Colombia,Consumo,404848.91,6137,310180.72,7111868.1984
+2026-12-01,BBVA Colombia,Bogotá D.C.,Colombia,Vivienda,32774.62,103,32774.62,417983.8898
+2026-12-01,BBVA Colombia,Bolívar,Colombia,Comercial ordinario,14846.5,309,14593.33,239549.6661
+2026-12-01,BBVA Colombia,Bolívar,Colombia,Consumo,24197.42,1689,20072.61,500766.1887
+2026-12-01,BBVA Colombia,Bolívar,Colombia,Vivienda,6532.41,21,6532.41,84654.1858
+2026-12-01,BBVA Colombia,Boyacá,Colombia,Comercial ordinario,16071.96,121,15959.25,253348.5826
+2026-12-01,BBVA Colombia,Boyacá,Colombia,Consumo,11969.36,1356,9100.86,228557.9509
+2026-12-01,BBVA Colombia,Boyacá,Colombia,Vivienda,1314.83,15,1314.83,17010.5978
+2026-12-01,BBVA Colombia,Caldas,Colombia,Comercial ordinario,60097.74,268,59948.85,1012378.732
+2026-12-01,BBVA Colombia,Caldas,Colombia,Comercial preferencial o corporativo,1840.0,2,1840.0,28638.2
+2026-12-01,BBVA Colombia,Caldas,Colombia,Consumo,13958.08,1114,9937.24,249975.5919
+2026-12-01,BBVA Colombia,Caldas,Colombia,Vivienda,1394.77,9,1394.77,17591.2739
+2026-12-01,BBVA Colombia,Caquetá,Colombia,Comercial ordinario,187.82,49,151.47,3695.7597
+2026-12-01,BBVA Colombia,Caquetá,Colombia,Consumo,7035.03,700,5957.22,159318.5837
+2026-12-01,BBVA Colombia,Caquetá,Colombia,Vivienda,160.0,2,160.0,1742.5
+2026-12-01,BBVA Colombia,Cauca,Colombia,Comercial ordinario,3373.7,31,3356.67,52047.8957
+2026-12-01,BBVA Colombia,Cauca,Colombia,Consumo,8134.99,686,6654.65,165259.9434
+2026-12-01,BBVA Colombia,Cauca,Colombia,Vivienda,1079.72,8,1079.72,14030.2227
+2026-12-01,BBVA Colombia,Cesar,Colombia,Comercial ordinario,41837.03,318,41724.07,852292.3909
+2026-12-01,BBVA Colombia,Cesar,Colombia,Comercial preferencial o corporativo,1740.0,2,1740.0,26510.4
+2026-12-01,BBVA Colombia,Cesar,Colombia,Consumo,18902.12,1353,16298.4,411073.9303
+2026-12-01,BBVA Colombia,Cesar,Colombia,Vivienda,2201.83,19,2201.83,30149.2158
+2026-12-01,BBVA Colombia,Córdoba,Colombia,Comercial ordinario,17880.27,187,17646.9,267907.2387
+2026-12-01,BBVA Colombia,Córdoba,Colombia,Consumo,17401.61,1644,14710.66,370800.2325
+2026-12-01,BBVA Colombia,Córdoba,Colombia,Vivienda,836.14,6,836.14,11995.1827
+2026-12-01,BBVA Colombia,Cundinamarca,Colombia,Comercial ordinario,6949.38,371,6526.61,119345.2047
+2026-12-01,BBVA Colombia,Cundinamarca,Colombia,Consumo,50631.62,4795,39705.89,979370.9306
+2026-12-01,BBVA Colombia,Cundinamarca,Colombia,Vivienda,10582.2,54,10582.2,134039.605
+2026-12-01,BBVA Colombia,Chocó,Colombia,Comercial ordinario,566.77,10,564.77,9283.393
+2026-12-01,BBVA Colombia,Chocó,Colombia,Consumo,1740.95,229,1602.02,42226.2193
+2026-12-01,BBVA Colombia,Huila,Colombia,Comercial ordinario,5845.36,130,5760.52,98583.6967
+2026-12-01,BBVA Colombia,Huila,Colombia,Comercial preferencial o corporativo,1300.0,1,1300.0,19591.0
+2026-12-01,BBVA Colombia,Huila,Colombia,Consumo,18957.2,1619,15042.13,385973.8663
+2026-12-01,BBVA Colombia,Huila,Colombia,Vivienda,3047.16,18,3047.16,39470.2276
+2026-12-01,BBVA Colombia,La Guajira,Colombia,Comercial ordinario,140.49,82,104.1,2488.0435
+2026-12-01,BBVA Colombia,La Guajira,Colombia,Consumo,9429.52,1256,8279.17,216776.507
+2026-12-01,BBVA Colombia,La Guajira,Colombia,Vivienda,460.0,2,460.0,6152.0
+2026-12-01,BBVA Colombia,Magdalena,Colombia,Comercial ordinario,38079.3,255,37922.58,684277.299
+2026-12-01,BBVA Colombia,Magdalena,Colombia,Comercial preferencial o corporativo,1750.0,1,1750.0,25707.5
+2026-12-01,BBVA Colombia,Magdalena,Colombia,Consumo,11631.12,1352,9719.39,253098.7545
+2026-12-01,BBVA Colombia,Magdalena,Colombia,Vivienda,1707.85,9,1707.85,22686.4396
+2026-12-01,BBVA Colombia,Meta,Colombia,Comercial ordinario,12576.07,258,12344.99,199873.8354
+2026-12-01,BBVA Colombia,Meta,Colombia,Comercial preferencial o corporativo,8000.0,5,8000.0,113040.0
+2026-12-01,BBVA Colombia,Meta,Colombia,Consumo,19889.61,1540,16890.33,433046.9896
+2026-12-01,BBVA Colombia,Meta,Colombia,Vivienda,1522.29,9,1522.29,21918.7548
+2026-12-01,BBVA Colombia,Nariño,Colombia,Comercial ordinario,3980.22,117,3872.91,73180.2368
+2026-12-01,BBVA Colombia,Nariño,Colombia,Consumo,9793.97,969,7743.18,195317.152
+2026-12-01,BBVA Colombia,Nariño,Colombia,Vivienda,548.38,4,548.38,7538.8102
+2026-12-01,BBVA Colombia,Norte de Santander,Colombia,Comercial ordinario,28608.9,178,28523.52,400173.2259
+2026-12-01,BBVA Colombia,Norte de Santander,Colombia,Comercial preferencial o corporativo,10340.0,3,10340.0,162670.1
+2026-12-01,BBVA Colombia,Norte de Santander,Colombia,Consumo,19973.22,1513,16705.17,417657.2059
+2026-12-01,BBVA Colombia,Norte de Santander,Colombia,Vivienda,1364.76,11,1364.76,16938.5205
+2026-12-01,BBVA Colombia,Quindío,Colombia,Comercial ordinario,4204.04,74,4167.58,58972.638
+2026-12-01,BBVA Colombia,Quindío,Colombia,Consumo,9280.33,889,7017.57,168069.7826
+2026-12-01,BBVA Colombia,Quindío,Colombia,Vivienda,1629.07,14,1629.07,21072.4736
+2026-12-01,BBVA Colombia,Risaralda,Colombia,Comercial ordinario,4226.02,223,3709.9,62817.4142
+2026-12-01,BBVA Colombia,Risaralda,Colombia,Comercial preferencial o corporativo,2000.0,1,2000.0,30380.0
+2026-12-01,BBVA Colombia,Risaralda,Colombia,Consumo,17164.58,1395,12309.47,297911.7445
+2026-12-01,BBVA Colombia,Risaralda,Colombia,Vivienda,1420.24,10,1420.24,20415.2773
+2026-12-01,BBVA Colombia,Santander,Colombia,Comercial ordinario,23826.46,476,23522.97,407272.894
+2026-12-01,BBVA Colombia,Santander,Colombia,Comercial preferencial o corporativo,37463.74,8,37463.74,529497.6432
+2026-12-01,BBVA Colombia,Santander,Colombia,Consumo,50899.2,3578,38969.69,960371.7778
+2026-12-01,BBVA Colombia,Santander,Colombia,Vivienda,5449.3,35,5449.3,75590.2025
+2026-12-01,BBVA Colombia,Sucre,Colombia,Comercial ordinario,1402.88,68,1377.06,23706.4581
+2026-12-01,BBVA Colombia,Sucre,Colombia,Consumo,6775.16,675,5953.56,147941.5432
+2026-12-01,BBVA Colombia,Sucre,Colombia,Vivienda,80.0,3,80.0,1050.85
+2026-12-01,BBVA Colombia,Tolima,Colombia,Comercial ordinario,28411.03,111,28347.17,423039.688
+2026-12-01,BBVA Colombia,Tolima,Colombia,Comercial preferencial o corporativo,5100.93,3,5100.93,69345.6108
+2026-12-01,BBVA Colombia,Tolima,Colombia,Consumo,19083.71,1583,15314.2,401127.0638
+2026-12-01,BBVA Colombia,Tolima,Colombia,Vivienda,3346.01,23,3346.01,39917.1878
+2026-12-01,BBVA Colombia,Valle del Cauca,Colombia,Comercial ordinario,140310.15,1163,138863.69,2661365.3764
+2026-12-01,BBVA Colombia,Valle del Cauca,Colombia,Comercial preferencial o corporativo,37068.48,11,37068.48,525098.9086
+2026-12-01,BBVA Colombia,Valle del Cauca,Colombia,Consumo,71676.96,4844,53601.53,1333205.5737
+2026-12-01,BBVA Colombia,Valle del Cauca,Colombia,Vivienda,8848.52,43,8848.52,114666.8637
+2026-12-01,BBVA Colombia,Arauca,Colombia,Comercial ordinario,360.76,37,343.08,6898.4515
+2026-12-01,BBVA Colombia,Arauca,Colombia,Consumo,5617.4,638,5037.37,129503.6998
+2026-12-01,BBVA Colombia,Casanare,Colombia,Comercial ordinario,1695.06,112,1587.74,31823.0555
+2026-12-01,BBVA Colombia,Casanare,Colombia,Consumo,12324.17,1164,10801.67,271600.1118
+2026-12-01,BBVA Colombia,Casanare,Colombia,Vivienda,672.5,3,672.5,10791.84
+2026-12-01,BBVA Colombia,Putumayo,Colombia,Comercial ordinario,184.7,59,158.43,4629.7911
+2026-12-01,BBVA Colombia,Putumayo,Colombia,Consumo,8852.67,1034,8133.94,207468.707
+2026-12-01,BBVA Colombia,Putumayo,Colombia,Vivienda,70.0,1,70.0,891.8
+2026-12-01,BBVA Colombia,San Andrés,Colombia,Comercial ordinario,336.44,53,266.07,6750.4442
+2026-12-01,BBVA Colombia,San Andrés,Colombia,Consumo,1049.11,225,862.59,23964.542
+2026-12-01,BBVA Colombia,Amazonas,Colombia,Comercial ordinario,233.24,58,44.7,1279.3327
+2026-12-01,BBVA Colombia,Amazonas,Colombia,Consumo,2879.29,473,2500.16,67136.1331
+2026-12-01,BBVA Colombia,Amazonas,Colombia,Vivienda,145.6,1,145.6,2338.336
+2026-12-01,BBVA Colombia,Guaviare,Colombia,Comercial ordinario,2570.05,9,2540.96,43497.3898
+2026-12-01,BBVA Colombia,Guaviare,Colombia,Consumo,1364.73,220,1174.06,31138.0167
+2026-12-01,BBVA Colombia,Guaviare,Colombia,Vivienda,640.0,2,640.0,9454.0
+2026-12-01,BBVA Colombia,Vichada,Colombia,Comercial ordinario,82.97,1,82.97,1878.4435
+2026-12-01,BBVA Colombia,Vichada,Colombia,Consumo,1161.91,213,1048.65,28309.7859
+2026-12-01,Banagrario,Antioquia,Colombia,Comercial ordinario,13383.26,183,13366.75,254069.8302
+2026-12-01,Banagrario,Antioquia,Colombia,Comercial preferencial o corporativo,1485.9,4,1485.9,21934.471
+2026-12-01,Banagrario,Antioquia,Colombia,Consumo,7900.98,1735,7382.78,143346.9793
+2026-12-01,Banagrario,Antioquia,Colombia,Crédito productivo,27145.96,1527,27145.96,513008.2208
+2026-12-01,Banagrario,Antioquia,Colombia,Vivienda,1986.75,14,1986.75,30015.1675
+2026-12-01,Banagrario,Atlántico,Colombia,Comercial ordinario,622.43,14,621.54,14923.2968
+2026-12-01,Banagrario,Atlántico,Colombia,Consumo,1313.88,255,1276.55,22521.347
+2026-12-01,Banagrario,Atlántico,Colombia,Crédito productivo,2260.92,143,2260.92,58222.1346
+2026-12-01,Banagrario,Atlántico,Colombia,Vivienda,328.0,2,328.0,2886.4
+2026-12-01,Banagrario,Bogotá D.C.,Colombia,Comercial ordinario,4224.08,33,4223.71,81027.9998
+2026-12-01,Banagrario,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,2250.0,2,2250.0,34162.5
+2026-12-01,Banagrario,Bogotá D.C.,Colombia,Consumo,4213.82,243,4024.28,52336.3574
+2026-12-01,Banagrario,Bogotá D.C.,Colombia,Crédito productivo,1443.76,80,1443.76,35980.8579
+2026-12-01,Banagrario,Bogotá D.C.,Colombia,Vivienda,2766.09,15,2766.09,27404.089
+2026-12-01,Banagrario,Bolívar,Colombia,Comercial ordinario,1907.69,12,1905.0,35758.41
+2026-12-01,Banagrario,Bolívar,Colombia,Consumo,1945.05,383,1864.26,36697.7823
+2026-12-01,Banagrario,Bolívar,Colombia,Crédito productivo,7427.59,366,7427.59,147479.7842
+2026-12-01,Banagrario,Bolívar,Colombia,Vivienda,401.88,3,401.88,5316.9001
+2026-12-01,Banagrario,Boyacá,Colombia,Comercial ordinario,7432.72,77,7421.26,147814.1247
+2026-12-01,Banagrario,Boyacá,Colombia,Consumo,5273.81,1599,4906.17,96232.9347
+2026-12-01,Banagrario,Boyacá,Colombia,Crédito productivo,27155.0,1523,27155.0,491752.9706
+2026-12-01,Banagrario,Boyacá,Colombia,Vivienda,2358.72,23,2358.72,34368.8198
+2026-12-01,Banagrario,Caldas,Colombia,Comercial ordinario,1964.57,27,1961.51,41776.191
+2026-12-01,Banagrario,Caldas,Colombia,Consumo,2352.17,391,2273.65,41081.6389
+2026-12-01,Banagrario,Caldas,Colombia,Crédito productivo,4413.51,320,4413.51,93361.1577
+2026-12-01,Banagrario,Caldas,Colombia,Vivienda,220.0,2,220.0,3355.0
+2026-12-01,Banagrario,Caquetá,Colombia,Comercial ordinario,1010.83,17,1010.83,21108.5648
+2026-12-01,Banagrario,Caquetá,Colombia,Consumo,800.06,318,683.13,14097.3038
+2026-12-01,Banagrario,Caquetá,Colombia,Crédito productivo,4227.16,240,4227.16,84720.7525
+2026-12-01,Banagrario,Cauca,Colombia,Comercial ordinario,561.47,8,561.47,12555.9324
+2026-12-01,Banagrario,Cauca,Colombia,Consumo,3389.53,617,3290.43,64364.4914
+2026-12-01,Banagrario,Cauca,Colombia,Crédito productivo,12412.49,786,12412.49,240086.885
+2026-12-01,Banagrario,Cauca,Colombia,Vivienda,166.35,1,166.35,2445.3545
+2026-12-01,Banagrario,Cesar,Colombia,Comercial ordinario,817.68,19,817.68,18439.5479
+2026-12-01,Banagrario,Cesar,Colombia,Comercial tesoreria,350.0,1,350.0,7518.0
+2026-12-01,Banagrario,Cesar,Colombia,Consumo,2236.27,518,2161.25,48190.7628
+2026-12-01,Banagrario,Cesar,Colombia,Crédito productivo,5641.9,289,5641.9,119647.6273
+2026-12-01,Banagrario,Cesar,Colombia,Vivienda,312.9,3,312.9,4676.97
+2026-12-01,Banagrario,Córdoba,Colombia,Comercial ordinario,1672.12,21,1672.12,32243.6062
+2026-12-01,Banagrario,Córdoba,Colombia,Consumo,2735.93,644,2643.96,50210.0568
+2026-12-01,Banagrario,Córdoba,Colombia,Crédito productivo,8800.09,519,8800.09,174275.579
+2026-12-01,Banagrario,Córdoba,Colombia,Vivienda,409.0,2,409.0,3825.7
+2026-12-01,Banagrario,Cundinamarca,Colombia,Comercial ordinario,4713.41,63,4713.41,87925.0475
+2026-12-01,Banagrario,Cundinamarca,Colombia,Comercial preferencial o corporativo,1750.0,2,1750.0,24776.5
+2026-12-01,Banagrario,Cundinamarca,Colombia,Consumo,5149.74,1657,4823.99,91889.1465
+2026-12-01,Banagrario,Cundinamarca,Colombia,Crédito productivo,21783.36,1244,21783.36,427900.9234
+2026-12-01,Banagrario,Cundinamarca,Colombia,Vivienda,1144.65,14,1144.65,17090.7923
+2026-12-01,Banagrario,Chocó,Colombia,Comercial ordinario,243.01,7,234.0,5065.99
+2026-12-01,Banagrario,Chocó,Colombia,Consumo,826.18,126,814.04,16959.23
+2026-12-01,Banagrario,Chocó,Colombia,Crédito productivo,3433.35,198,3433.35,66376.7294
+2026-12-01,Banagrario,Huila,Colombia,Comercial ordinario,3973.83,59,3973.83,75686.0734
+2026-12-01,Banagrario,Huila,Colombia,Comercial preferencial o corporativo,5000.0,2,5000.0,70330.0
+2026-12-01,Banagrario,Huila,Colombia,Consumo,3323.16,1204,2749.61,57697.4558
+2026-12-01,Banagrario,Huila,Colombia,Crédito productivo,14285.58,842,14285.58,281610.423
+2026-12-01,Banagrario,Huila,Colombia,Vivienda,396.1,4,396.1,5088.9356
+2026-12-01,Banagrario,La Guajira,Colombia,Comercial ordinario,170.0,2,170.0,3615.9
+2026-12-01,Banagrario,La Guajira,Colombia,Consumo,570.13,149,553.78,11183.6281
+2026-12-01,Banagrario,La Guajira,Colombia,Crédito productivo,1531.75,87,1531.75,30075.8127
+2026-12-01,Banagrario,Magdalena,Colombia,Comercial ordinario,851.45,9,851.45,15240.7405
+2026-12-01,Banagrario,Magdalena,Colombia,Consumo,1038.74,245,1016.13,18970.6645
+2026-12-01,Banagrario,Magdalena,Colombia,Crédito productivo,3927.51,200,3927.51,88292.5614
+2026-12-01,Banagrario,Magdalena,Colombia,Vivienda,203.0,1,203.0,3085.6
+2026-12-01,Banagrario,Meta,Colombia,Comercial ordinario,4796.42,50,4788.97,93316.8158
+2026-12-01,Banagrario,Meta,Colombia,Comercial preferencial o corporativo,209.0,1,209.0,2963.62
+2026-12-01,Banagrario,Meta,Colombia,Consumo,2914.34,789,2767.88,58831.4153
+2026-12-01,Banagrario,Meta,Colombia,Crédito productivo,9360.7,425,9360.7,194970.617
+2026-12-01,Banagrario,Meta,Colombia,Vivienda,587.0,7,587.0,8349.4
+2026-12-01,Banagrario,Nariño,Colombia,Comercial ordinario,1411.0,9,1411.0,23878.77
+2026-12-01,Banagrario,Nariño,Colombia,Comercial preferencial o corporativo,416.0,1,416.0,5807.36
+2026-12-01,Banagrario,Nariño,Colombia,Consumo,2226.57,584,2084.9,40639.0121
+2026-12-01,Banagrario,Nariño,Colombia,Crédito productivo,19911.02,1198,19911.02,375559.7889
+2026-12-01,Banagrario,Nariño,Colombia,Vivienda,250.0,1,250.0,2325.0
+2026-12-01,Banagrario,Norte de Santander,Colombia,Comercial ordinario,2656.04,29,2655.15,49055.8876
+2026-12-01,Banagrario,Norte de Santander,Colombia,Consumo,1545.74,568,1438.54,26994.7445
+2026-12-01,Banagrario,Norte de Santander,Colombia,Crédito productivo,7230.34,404,7230.34,148359.6857
+2026-12-01,Banagrario,Norte de Santander,Colombia,Vivienda,214.5,2,214.5,3274.6036
+2026-12-01,Banagrario,Quindío,Colombia,Comercial ordinario,542.73,10,542.73,11190.5479
+2026-12-01,Banagrario,Quindío,Colombia,Consumo,834.2,180,806.83,16402.9137
+2026-12-01,Banagrario,Quindío,Colombia,Crédito productivo,1521.8,96,1521.8,33621.4872
+2026-12-01,Banagrario,Quindío,Colombia,Vivienda,310.0,6,310.0,4622.5
+2026-12-01,Banagrario,Risaralda,Colombia,Comercial ordinario,1819.13,16,1819.13,31700.9061
+2026-12-01,Banagrario,Risaralda,Colombia,Consumo,1071.62,202,1021.34,18749.4608
+2026-12-01,Banagrario,Risaralda,Colombia,Crédito productivo,2574.17,179,2574.17,59662.1798
+2026-12-01,Banagrario,Risaralda,Colombia,Vivienda,178.5,1,178.5,2713.2
+2026-12-01,Banagrario,Santander,Colombia,Comercial ordinario,2969.12,70,2961.24,60458.6221
+2026-12-01,Banagrario,Santander,Colombia,Comercial preferencial o corporativo,1230.0,1,1230.0,17367.6
+2026-12-01,Banagrario,Santander,Colombia,Consumo,3166.83,983,2970.48,56377.6603
+2026-12-01,Banagrario,Santander,Colombia,Crédito productivo,13135.65,800,13135.65,260895.8692
+2026-12-01,Banagrario,Santander,Colombia,Vivienda,1168.6,9,1168.6,15522.2
+2026-12-01,Banagrario,Sucre,Colombia,Comercial ordinario,1052.77,9,1052.77,17984.7371
+2026-12-01,Banagrario,Sucre,Colombia,Consumo,1479.74,451,1394.31,28381.6068
+2026-12-01,Banagrario,Sucre,Colombia,Crédito productivo,6792.3,321,6792.3,134352.9541
+2026-12-01,Banagrario,Tolima,Colombia,Comercial ordinario,3332.35,64,3331.15,67129.9086
+2026-12-01,Banagrario,Tolima,Colombia,Consumo,3482.57,1222,3143.92,62635.6412
+2026-12-01,Banagrario,Tolima,Colombia,Crédito productivo,12903.92,783,12903.92,259768.9399
+2026-12-01,Banagrario,Tolima,Colombia,Vivienda,287.0,2,287.0,4218.9
+2026-12-01,Banagrario,Valle del Cauca,Colombia,Comercial ordinario,11828.43,57,11814.96,183187.1637
+2026-12-01,Banagrario,Valle del Cauca,Colombia,Comercial preferencial o corporativo,768.0,2,768.0,10822.99
+2026-12-01,Banagrario,Valle del Cauca,Colombia,Consumo,4411.33,866,4199.99,83497.3602
+2026-12-01,Banagrario,Valle del Cauca,Colombia,Crédito productivo,6326.72,417,6326.72,148100.7634
+2026-12-01,Banagrario,Valle del Cauca,Colombia,Vivienda,869.96,9,869.96,11658.083
+2026-12-01,Banagrario,Arauca,Colombia,Comercial ordinario,799.1,15,799.1,16500.7097
+2026-12-01,Banagrario,Arauca,Colombia,Consumo,1132.04,314,1059.34,17780.5588
+2026-12-01,Banagrario,Arauca,Colombia,Crédito productivo,3708.1,179,3708.1,74652.5071
+2026-12-01,Banagrario,Arauca,Colombia,Vivienda,75.0,1,75.0,1110.0
+2026-12-01,Banagrario,Casanare,Colombia,Comercial ordinario,3194.5,50,3177.26,62025.2564
+2026-12-01,Banagrario,Casanare,Colombia,Consumo,1409.98,575,1244.63,27416.5619
+2026-12-01,Banagrario,Casanare,Colombia,Crédito productivo,6912.8,326,6912.8,135605.8465
+2026-12-01,Banagrario,Casanare,Colombia,Vivienda,209.6,3,209.6,3097.12
+2026-12-01,Banagrario,Putumayo,Colombia,Comercial ordinario,175.0,8,175.0,4169.7
+2026-12-01,Banagrario,Putumayo,Colombia,Consumo,1096.0,230,1025.55,19728.654
+2026-12-01,Banagrario,Putumayo,Colombia,Crédito productivo,3981.21,213,3981.21,77181.1193
+2026-12-01,Banagrario,San Andrés,Colombia,Comercial ordinario,0.15,1,0.15,4.3147
+2026-12-01,Banagrario,San Andrés,Colombia,Consumo,138.23,84,134.41,2752.8631
+2026-12-01,Banagrario,San Andrés,Colombia,Crédito productivo,224.3,14,224.3,6307.132
+2026-12-01,Banagrario,Amazonas,Colombia,Comercial ordinario,540.0,2,540.0,9913.4
+2026-12-01,Banagrario,Amazonas,Colombia,Consumo,12.92,39,10.84,286.9612
+2026-12-01,Banagrario,Amazonas,Colombia,Crédito productivo,5.0,1,5.0,93.8
+2026-12-01,Banagrario,Guainía,Colombia,Comercial ordinario,64.0,2,45.0,774.45
+2026-12-01,Banagrario,Guainía,Colombia,Consumo,222.02,28,217.61,4429.1882
+2026-12-01,Banagrario,Guainía,Colombia,Crédito productivo,81.87,7,81.87,1935.4809
+2026-12-01,Banagrario,Guaviare,Colombia,Comercial ordinario,670.0,3,670.0,14410.5
+2026-12-01,Banagrario,Guaviare,Colombia,Consumo,187.68,38,184.17,3927.6466
+2026-12-01,Banagrario,Guaviare,Colombia,Crédito productivo,1180.23,52,1180.23,22033.2704
+2026-12-01,Banagrario,Vaupés,Colombia,Consumo,6.83,12,4.62,133.1977
+2026-12-01,Banagrario,Vaupés,Colombia,Crédito productivo,5.0,1,5.0,91.9
+2026-12-01,Banagrario,Vichada,Colombia,Consumo,342.17,54,338.78,6994.5431
+2026-12-01,Banagrario,Vichada,Colombia,Crédito productivo,235.8,18,235.8,4892.256
+2026-12-01,Bancamía,Antioquia,Colombia,Crédito productivo,13676.44,761,13676.44,605854.8585
+2026-12-01,Bancamía,Atlántico,Colombia,Crédito productivo,799.75,36,799.75,34410.097
+2026-12-01,Bancamía,Bogotá D.C.,Colombia,Crédito productivo,10294.47,536,10294.47,467267.7048
+2026-12-01,Bancamía,Bolívar,Colombia,Crédito productivo,2244.99,165,2244.99,107657.033
+2026-12-01,Bancamía,Boyacá,Colombia,Crédito productivo,2752.09,183,2752.09,125937.1524
+2026-12-01,Bancamía,Caldas,Colombia,Consumo,8.57,2,8.57,50.331
+2026-12-01,Bancamía,Caldas,Colombia,Crédito productivo,1450.76,116,1450.76,69792.0648
+2026-12-01,Bancamía,Caquetá,Colombia,Crédito productivo,1634.26,155,1634.26,79314.4274
+2026-12-01,Bancamía,Cauca,Colombia,Consumo,2.37,1,2.37,13.7429
+2026-12-01,Bancamía,Cauca,Colombia,Crédito productivo,1804.08,139,1804.08,86695.9131
+2026-12-01,Bancamía,Cesar,Colombia,Crédito productivo,2264.61,149,2264.61,100448.2823
+2026-12-01,Bancamía,Córdoba,Colombia,Consumo,1.84,1,1.84,10.645
+2026-12-01,Bancamía,Córdoba,Colombia,Crédito productivo,3316.39,323,3316.39,165388.8164
+2026-12-01,Bancamía,Cundinamarca,Colombia,Consumo,2.67,1,2.67,15.4629
+2026-12-01,Bancamía,Cundinamarca,Colombia,Crédito productivo,5920.29,441,5920.29,281960.7415
+2026-12-01,Bancamía,Chocó,Colombia,Crédito productivo,1314.19,90,1314.19,63862.6459
+2026-12-01,Bancamía,Huila,Colombia,Crédito productivo,1955.76,156,1955.76,93863.5762
+2026-12-01,Bancamía,La Guajira,Colombia,Crédito productivo,1317.65,101,1317.65,67045.0128
+2026-12-01,Bancamía,Magdalena,Colombia,Crédito productivo,1934.41,118,1934.41,84826.3575
+2026-12-01,Bancamía,Magdalena,Colombia,Vivienda,52.66,1,52.66,210.6208
+2026-12-01,Bancamía,Meta,Colombia,Crédito productivo,1910.36,111,1910.36,83798.1527
+2026-12-01,Bancamía,Nariño,Colombia,Crédito productivo,1689.4,159,1689.4,90124.6657
+2026-12-01,Bancamía,Norte de Santander,Colombia,Crédito productivo,2598.79,176,2598.79,121689.9342
+2026-12-01,Bancamía,Quindío,Colombia,Crédito productivo,367.71,30,367.71,18892.6548
+2026-12-01,Bancamía,Risaralda,Colombia,Crédito productivo,666.0,52,666.0,31812.1128
+2026-12-01,Bancamía,Santander,Colombia,Crédito productivo,2963.23,242,2963.23,142053.5795
+2026-12-01,Bancamía,Sucre,Colombia,Consumo,4.12,1,4.12,23.9118
+2026-12-01,Bancamía,Sucre,Colombia,Crédito productivo,1886.53,167,1886.53,92016.4663
+2026-12-01,Bancamía,Tolima,Colombia,Crédito productivo,2349.35,183,2349.35,109718.4752
+2026-12-01,Bancamía,Valle del Cauca,Colombia,Consumo,20.36,2,20.36,122.7656
+2026-12-01,Bancamía,Valle del Cauca,Colombia,Crédito productivo,5374.41,365,5374.41,250623.2846
+2026-12-01,Bancamía,Arauca,Colombia,Crédito productivo,1291.99,72,1291.99,62194.2922
+2026-12-01,Bancamía,Casanare,Colombia,Crédito productivo,2074.0,124,2074.0,89775.5073
+2026-12-01,Bancamía,Putumayo,Colombia,Crédito productivo,1882.04,151,1882.04,91214.4493
+2026-12-01,Bancamía,San Andrés,Colombia,Crédito productivo,243.09,15,243.09,11800.7839
+2026-12-01,Bancamía,Amazonas,Colombia,Crédito productivo,351.34,30,351.34,17193.7629
+2026-12-01,Bancamía,Guainía,Colombia,Crédito productivo,309.25,14,309.25,12810.8646
+2026-12-01,Bancamía,Guaviare,Colombia,Crédito productivo,712.97,43,712.97,30258.2021
+2026-12-01,Bancamía,Vaupés,Colombia,Crédito productivo,127.59,23,127.59,7413.3974
+2026-12-01,Bancamía,Vichada,Colombia,Crédito productivo,91.65,11,91.65,4256.3729
+2026-12-01,Bancien,Antioquia,Colombia,Consumo,6705.31,318,6705.06,133725.1301
+2026-12-01,Bancien,Atlántico,Colombia,Consumo,2119.92,97,2119.57,42927.5764
+2026-12-01,Bancien,Bogotá D.C.,Colombia,Consumo,5508.02,210,5470.83,108943.0382
+2026-12-01,Bancien,Bolívar,Colombia,Consumo,1509.43,53,1509.22,29965.8086
+2026-12-01,Bancien,Boyacá,Colombia,Consumo,397.49,75,397.16,8659.5583
+2026-12-01,Bancien,Caldas,Colombia,Consumo,1155.6,78,1154.35,23230.872
+2026-12-01,Bancien,Caquetá,Colombia,Consumo,175.45,31,175.45,3637.4708
+2026-12-01,Bancien,Cauca,Colombia,Consumo,266.03,41,266.03,5443.0351
+2026-12-01,Bancien,Cesar,Colombia,Consumo,1751.78,115,1744.65,33646.6426
+2026-12-01,Bancien,Córdoba,Colombia,Consumo,642.58,35,642.16,12193.2752
+2026-12-01,Bancien,Cundinamarca,Colombia,Consumo,1050.75,109,1043.03,20869.9059
+2026-12-01,Bancien,Chocó,Colombia,Consumo,41.24,3,41.24,810.1896
+2026-12-01,Bancien,Huila,Colombia,Consumo,774.45,82,774.45,16036.1838
+2026-12-01,Bancien,La Guajira,Colombia,Consumo,610.31,24,610.31,11858.6011
+2026-12-01,Bancien,Magdalena,Colombia,Consumo,988.87,43,987.14,20075.5259
+2026-12-01,Bancien,Meta,Colombia,Consumo,370.43,86,370.43,7482.5165
+2026-12-01,Bancien,Nariño,Colombia,Consumo,133.64,9,133.64,2719.4057
+2026-12-01,Bancien,Norte de Santander,Colombia,Consumo,884.48,35,883.44,16950.6317
+2026-12-01,Bancien,Quindío,Colombia,Consumo,700.56,50,700.56,14003.0929
+2026-12-01,Bancien,Risaralda,Colombia,Consumo,554.55,105,554.55,11438.9746
+2026-12-01,Bancien,Santander,Colombia,Consumo,1000.45,171,999.56,20989.0085
+2026-12-01,Bancien,Sucre,Colombia,Consumo,507.9,20,507.22,10234.7768
+2026-12-01,Bancien,Tolima,Colombia,Consumo,784.85,37,782.73,15985.0208
+2026-12-01,Bancien,Valle del Cauca,Colombia,Consumo,4297.03,284,4296.97,86493.3535
+2026-12-01,Bancien,Arauca,Colombia,Consumo,8.21,3,8.21,179.9469
+2026-12-01,Bancien,Casanare,Colombia,Consumo,152.82,5,152.82,2993.351
+2026-12-01,Bancien,Putumayo,Colombia,Consumo,91.91,2,91.91,1763.27
+2026-12-01,Bancien,San Andrés,Colombia,Consumo,81.49,5,81.41,1594.3392
+2026-12-01,Bancien,Guaviare,Colombia,Consumo,0.68,2,0.68,19.9893
+2026-12-01,Banco Btg Pactual Colombia,Antioquia,Colombia,Comercial ordinario,10830.47,27,10830.47,154692.9984
+2026-12-01,Banco Btg Pactual Colombia,Antioquia,Colombia,Comercial preferencial o corporativo,58051.28,1,58051.28,1037376.3729
+2026-12-01,Banco Btg Pactual Colombia,Bogotá D.C.,Colombia,Comercial ordinario,66826.54,179,66826.54,1000175.5742
+2026-12-01,Banco Btg Pactual Colombia,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,10000.0,1,10000.0,184100.0
+2026-12-01,Banco Btg Pactual Colombia,Cauca,Colombia,Comercial ordinario,293.96,2,293.96,4716.0024
+2026-12-01,Banco Btg Pactual Colombia,Cundinamarca,Colombia,Comercial ordinario,42.94,6,42.94,672.9242
+2026-12-01,Banco Btg Pactual Colombia,Valle del Cauca,Colombia,Comercial ordinario,1521.64,13,1521.64,22983.4524
+2026-12-01,Banco Caja Social,Antioquia,Colombia,Comercial ordinario,5405.31,1142,5405.31,98775.1981
+2026-12-01,Banco Caja Social,Antioquia,Colombia,Comercial preferencial o corporativo,300.0,1,300.0,4734.0
+2026-12-01,Banco Caja Social,Antioquia,Colombia,Consumo,19997.46,5105,19997.46,436344.7001
+2026-12-01,Banco Caja Social,Antioquia,Colombia,Crédito productivo,7088.85,286,7088.85,251579.783
+2026-12-01,Banco Caja Social,Antioquia,Colombia,Vivienda,6703.05,56,6703.05,97777.3035
+2026-12-01,Banco Caja Social,Atlántico,Colombia,Comercial ordinario,1572.66,577,1572.66,32591.1434
+2026-12-01,Banco Caja Social,Atlántico,Colombia,Consumo,3918.14,1736,3918.14,88363.0276
+2026-12-01,Banco Caja Social,Atlántico,Colombia,Crédito productivo,3971.15,166,3971.15,146710.02
+2026-12-01,Banco Caja Social,Atlántico,Colombia,Vivienda,3088.01,30,3088.01,41357.8601
+2026-12-01,Banco Caja Social,Bogotá D.C.,Colombia,Comercial ordinario,19405.13,3639,19405.13,395587.3847
+2026-12-01,Banco Caja Social,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,44439.6,17,44439.6,449750.6541
+2026-12-01,Banco Caja Social,Bogotá D.C.,Colombia,Consumo,81056.57,9873,81056.57,1886783.4196
+2026-12-01,Banco Caja Social,Bogotá D.C.,Colombia,Crédito productivo,17725.7,666,17725.7,663854.4065
+2026-12-01,Banco Caja Social,Bogotá D.C.,Colombia,Vivienda,37766.71,186,37766.71,525578.7959
+2026-12-01,Banco Caja Social,Bolívar,Colombia,Comercial ordinario,881.19,173,881.19,15629.201
+2026-12-01,Banco Caja Social,Bolívar,Colombia,Comercial preferencial o corporativo,473.18,1,473.18,6988.8834
+2026-12-01,Banco Caja Social,Bolívar,Colombia,Consumo,1620.84,668,1620.84,36032.9877
+2026-12-01,Banco Caja Social,Bolívar,Colombia,Crédito productivo,1157.9,78,1157.9,51327.985
+2026-12-01,Banco Caja Social,Bolívar,Colombia,Vivienda,101.47,1,101.47,1014.7285
+2026-12-01,Banco Caja Social,Boyacá,Colombia,Comercial ordinario,1910.34,440,1910.34,31671.5703
+2026-12-01,Banco Caja Social,Boyacá,Colombia,Consumo,3565.13,1889,3565.13,83568.6741
+2026-12-01,Banco Caja Social,Boyacá,Colombia,Crédito productivo,3321.75,162,3321.75,119737.6715
+2026-12-01,Banco Caja Social,Boyacá,Colombia,Vivienda,1230.9,15,1230.9,18452.3281
+2026-12-01,Banco Caja Social,Caldas,Colombia,Comercial ordinario,1702.6,276,1702.6,28722.4756
+2026-12-01,Banco Caja Social,Caldas,Colombia,Consumo,3466.62,1448,3466.62,76381.7809
+2026-12-01,Banco Caja Social,Caldas,Colombia,Crédito productivo,1311.75,61,1311.75,47621.2353
+2026-12-01,Banco Caja Social,Caldas,Colombia,Vivienda,2087.56,9,2087.56,29605.1124
+2026-12-01,Banco Caja Social,Caquetá,Colombia,Comercial ordinario,27.55,67,27.55,717.3682
+2026-12-01,Banco Caja Social,Caquetá,Colombia,Consumo,482.62,407,482.62,12032.8847
+2026-12-01,Banco Caja Social,Caquetá,Colombia,Crédito productivo,878.04,47,878.04,35871.0181
+2026-12-01,Banco Caja Social,Caquetá,Colombia,Vivienda,97.78,1,97.78,1461.8484
+2026-12-01,Banco Caja Social,Cauca,Colombia,Comercial ordinario,33.11,76,33.11,852.5753
+2026-12-01,Banco Caja Social,Cauca,Colombia,Consumo,794.54,304,794.54,18457.5522
+2026-12-01,Banco Caja Social,Cauca,Colombia,Crédito productivo,497.75,42,497.75,22622.5375
+2026-12-01,Banco Caja Social,Cauca,Colombia,Vivienda,303.1,3,303.1,4637.0157
+2026-12-01,Banco Caja Social,Cesar,Colombia,Comercial ordinario,96.11,218,96.11,2482.1397
+2026-12-01,Banco Caja Social,Cesar,Colombia,Consumo,499.7,298,499.7,11549.9325
+2026-12-01,Banco Caja Social,Cesar,Colombia,Crédito productivo,929.8,57,929.8,38408.7475
+2026-12-01,Banco Caja Social,Cesar,Colombia,Vivienda,86.68,1,86.68,1295.7912
+2026-12-01,Banco Caja Social,Córdoba,Colombia,Comercial ordinario,93.24,215,93.24,2392.9798
+2026-12-01,Banco Caja Social,Córdoba,Colombia,Consumo,892.4,505,892.4,20366.7837
+2026-12-01,Banco Caja Social,Córdoba,Colombia,Crédito productivo,1787.45,124,1787.45,80874.5685
+2026-12-01,Banco Caja Social,Córdoba,Colombia,Vivienda,140.0,2,140.0,2069.0
+2026-12-01,Banco Caja Social,Cundinamarca,Colombia,Comercial ordinario,1824.44,1202,1824.44,39348.054
+2026-12-01,Banco Caja Social,Cundinamarca,Colombia,Comercial preferencial o corporativo,4850.0,5,4850.0,67403.0
+2026-12-01,Banco Caja Social,Cundinamarca,Colombia,Consumo,15263.99,7120,15263.99,350890.1817
+2026-12-01,Banco Caja Social,Cundinamarca,Colombia,Crédito productivo,7668.06,334,7668.06,286955.3269
+2026-12-01,Banco Caja Social,Cundinamarca,Colombia,Vivienda,8897.38,80,8897.38,111710.005
+2026-12-01,Banco Caja Social,Chocó,Colombia,Consumo,67.53,11,67.53,1391.8823
+2026-12-01,Banco Caja Social,Huila,Colombia,Comercial ordinario,277.66,313,277.66,7589.6178
+2026-12-01,Banco Caja Social,Huila,Colombia,Consumo,2543.25,1207,2543.25,59020.6121
+2026-12-01,Banco Caja Social,Huila,Colombia,Crédito productivo,2452.27,118,2452.27,88227.235
+2026-12-01,Banco Caja Social,Huila,Colombia,Vivienda,317.19,5,317.19,4854.4709
+2026-12-01,Banco Caja Social,La Guajira,Colombia,Comercial ordinario,2.63,4,2.63,65.5603
+2026-12-01,Banco Caja Social,La Guajira,Colombia,Consumo,122.37,7,122.37,2718.431
+2026-12-01,Banco Caja Social,La Guajira,Colombia,Crédito productivo,158.1,9,158.1,6298.065
+2026-12-01,Banco Caja Social,Magdalena,Colombia,Comercial ordinario,95.6,196,95.6,2465.3573
+2026-12-01,Banco Caja Social,Magdalena,Colombia,Consumo,907.08,493,907.08,20984.7098
+2026-12-01,Banco Caja Social,Magdalena,Colombia,Crédito productivo,1400.0,70,1400.0,54289.9605
+2026-12-01,Banco Caja Social,Magdalena,Colombia,Vivienda,228.78,4,228.78,3542.8809
+2026-12-01,Banco Caja Social,Meta,Colombia,Comercial ordinario,305.71,365,305.71,8175.8496
+2026-12-01,Banco Caja Social,Meta,Colombia,Consumo,2812.37,1411,2812.37,65686.2743
+2026-12-01,Banco Caja Social,Meta,Colombia,Crédito productivo,2353.15,116,2353.15,95627.3185
+2026-12-01,Banco Caja Social,Meta,Colombia,Vivienda,441.58,6,441.58,7037.044
+2026-12-01,Banco Caja Social,Nariño,Colombia,Comercial ordinario,79.41,208,79.41,2032.1429
+2026-12-01,Banco Caja Social,Nariño,Colombia,Consumo,2005.12,781,2005.12,46108.9396
+2026-12-01,Banco Caja Social,Nariño,Colombia,Crédito productivo,2920.25,196,2920.25,105399.2825
+2026-12-01,Banco Caja Social,Nariño,Colombia,Vivienda,130.0,1,130.0,1904.5
+2026-12-01,Banco Caja Social,Norte de Santander,Colombia,Comercial ordinario,336.97,601,336.97,8789.8901
+2026-12-01,Banco Caja Social,Norte de Santander,Colombia,Consumo,2234.08,1377,2234.08,54960.075
+2026-12-01,Banco Caja Social,Norte de Santander,Colombia,Crédito productivo,4534.3,211,4534.3,172877.0243
+2026-12-01,Banco Caja Social,Norte de Santander,Colombia,Vivienda,853.18,10,853.18,12703.7988
+2026-12-01,Banco Caja Social,Quindío,Colombia,Comercial ordinario,716.74,142,716.74,13963.6905
+2026-12-01,Banco Caja Social,Quindío,Colombia,Consumo,1371.94,563,1371.94,30275.2956
+2026-12-01,Banco Caja Social,Quindío,Colombia,Crédito productivo,531.7,42,531.7,27047.585
+2026-12-01,Banco Caja Social,Quindío,Colombia,Vivienda,1018.07,12,1018.07,11565.908
+2026-12-01,Banco Caja Social,Risaralda,Colombia,Comercial ordinario,3238.34,326,3238.34,54886.8499
+2026-12-01,Banco Caja Social,Risaralda,Colombia,Consumo,3620.74,1472,3620.74,80000.209
+2026-12-01,Banco Caja Social,Risaralda,Colombia,Crédito productivo,1597.4,62,1597.4,58130.9
+2026-12-01,Banco Caja Social,Risaralda,Colombia,Vivienda,1543.85,12,1543.85,17051.9911
+2026-12-01,Banco Caja Social,Santander,Colombia,Comercial ordinario,1129.27,850,1129.27,24326.6451
+2026-12-01,Banco Caja Social,Santander,Colombia,Comercial preferencial o corporativo,1100.0,2,1100.0,16259.0
+2026-12-01,Banco Caja Social,Santander,Colombia,Consumo,7070.49,3090,7070.49,158196.4128
+2026-12-01,Banco Caja Social,Santander,Colombia,Crédito productivo,4632.66,265,4632.66,176933.7733
+2026-12-01,Banco Caja Social,Santander,Colombia,Vivienda,1852.17,23,1852.17,27950.6861
+2026-12-01,Banco Caja Social,Sucre,Colombia,Comercial ordinario,34.6,85,34.6,906.6151
+2026-12-01,Banco Caja Social,Sucre,Colombia,Consumo,261.56,104,261.56,5885.5536
+2026-12-01,Banco Caja Social,Sucre,Colombia,Crédito productivo,370.65,41,370.65,18962.6525
+2026-12-01,Banco Caja Social,Tolima,Colombia,Comercial ordinario,578.99,532,578.99,13109.0547
+2026-12-01,Banco Caja Social,Tolima,Colombia,Consumo,3869.24,2008,3869.24,89146.1869
+2026-12-01,Banco Caja Social,Tolima,Colombia,Crédito productivo,2706.01,129,2706.01,101980.8361
+2026-12-01,Banco Caja Social,Tolima,Colombia,Vivienda,781.5,12,781.5,10970.1661
+2026-12-01,Banco Caja Social,Valle del Cauca,Colombia,Comercial ordinario,6192.47,1119,6192.47,110430.2194
+2026-12-01,Banco Caja Social,Valle del Cauca,Colombia,Comercial preferencial o corporativo,4660.0,2,4660.0,72751.4
+2026-12-01,Banco Caja Social,Valle del Cauca,Colombia,Consumo,17363.72,5438,17363.72,380091.4741
+2026-12-01,Banco Caja Social,Valle del Cauca,Colombia,Crédito productivo,7843.07,295,7843.07,277418.7453
+2026-12-01,Banco Caja Social,Valle del Cauca,Colombia,Vivienda,7652.47,59,7652.47,99759.8983
+2026-12-01,Banco Caja Social,Arauca,Colombia,Comercial ordinario,45.03,109,45.03,1160.1881
+2026-12-01,Banco Caja Social,Arauca,Colombia,Consumo,611.03,302,611.03,14656.1542
+2026-12-01,Banco Caja Social,Arauca,Colombia,Crédito productivo,542.85,32,542.85,22449.615
+2026-12-01,Banco Caja Social,Casanare,Colombia,Comercial ordinario,25.74,57,25.74,660.0061
+2026-12-01,Banco Caja Social,Casanare,Colombia,Consumo,522.42,278,522.42,11894.5548
+2026-12-01,Banco Caja Social,Casanare,Colombia,Crédito productivo,419.88,20,419.88,14873.2176
+2026-12-01,Banco Caja Social,Casanare,Colombia,Vivienda,87.3,2,87.3,1418.625
+2026-12-01,Banco Caja Social,Putumayo,Colombia,Comercial ordinario,0.16,2,0.16,4.6581
+2026-12-01,Banco Caja Social,Putumayo,Colombia,Consumo,1.1,6,1.1,31.4301
+2026-12-01,Banco Caja Social,San Andrés,Colombia,Comercial ordinario,81.69,54,81.69,2211.2619
+2026-12-01,Banco Caja Social,San Andrés,Colombia,Comercial preferencial o corporativo,800.0,1,800.0,13128.0
+2026-12-01,Banco Caja Social,San Andrés,Colombia,Consumo,538.35,542,538.35,13527.0258
+2026-12-01,Banco Caja Social,San Andrés,Colombia,Crédito productivo,414.75,11,414.75,14944.7
+2026-12-01,Banco Caja Social,San Andrés,Colombia,Vivienda,63.22,1,63.22,919.8027
+2026-12-01,Banco Caja Social,Amazonas,Colombia,Comercial ordinario,1.41,2,1.41,36.4077
+2026-12-01,Banco Caja Social,Amazonas,Colombia,Consumo,0.34,2,0.34,9.5673
+2026-12-01,Banco Caja Social,Vaupés,Colombia,Consumo,1.1,2,1.1,30.857
+2026-12-01,Banco Contactar,Antioquia,Colombia,Crédito productivo,18.0,3,18.0,1205.0
+2026-12-01,Banco Contactar,Atlántico,Colombia,Crédito productivo,812.3,84,812.3,49329.588
+2026-12-01,Banco Contactar,Bogotá D.C.,Colombia,Crédito productivo,850.9,91,850.9,51234.945
+2026-12-01,Banco Contactar,Bolívar,Colombia,Crédito productivo,618.1,53,618.1,37857.77
+2026-12-01,Banco Contactar,Boyacá,Colombia,Crédito productivo,2281.4,228,2281.4,121122.647
+2026-12-01,Banco Contactar,Caldas,Colombia,Crédito productivo,191.9,25,191.9,11070.716
+2026-12-01,Banco Contactar,Caquetá,Colombia,Crédito productivo,348.7,41,348.7,19986.908
+2026-12-01,Banco Contactar,Cauca,Colombia,Comercial ordinario,50.4,1,50.4,1428.336
+2026-12-01,Banco Contactar,Cauca,Colombia,Crédito productivo,1436.1,197,1436.1,86842.746
+2026-12-01,Banco Contactar,Cesar,Colombia,Crédito productivo,44.1,6,44.1,1839.547
+2026-12-01,Banco Contactar,Cundinamarca,Colombia,Comercial ordinario,75.9,1,75.9,2151.006
+2026-12-01,Banco Contactar,Cundinamarca,Colombia,Crédito productivo,5742.2,653,5742.2,324528.754
+2026-12-01,Banco Contactar,Huila,Colombia,Comercial ordinario,475.9,7,475.9,13487.006
+2026-12-01,Banco Contactar,Huila,Colombia,Crédito productivo,5466.3,629,5466.3,287800.429
+2026-12-01,Banco Contactar,Meta,Colombia,Crédito productivo,2515.9,270,2515.9,132863.984
+2026-12-01,Banco Contactar,Nariño,Colombia,Crédito productivo,8202.1,1014,8202.1,444500.601
+2026-12-01,Banco Contactar,Norte de Santander,Colombia,Crédito productivo,648.3,96,648.3,33015.56
+2026-12-01,Banco Contactar,Quindío,Colombia,Crédito productivo,293.8,31,293.8,18695.04
+2026-12-01,Banco Contactar,Risaralda,Colombia,Crédito productivo,23.2,4,23.2,1548.914
+2026-12-01,Banco Contactar,Santander,Colombia,Crédito productivo,1657.4,222,1657.4,94076.58
+2026-12-01,Banco Contactar,Tolima,Colombia,Comercial ordinario,219.7,5,219.7,6226.298
+2026-12-01,Banco Contactar,Tolima,Colombia,Crédito productivo,4836.2,689,4836.2,267242.229
+2026-12-01,Banco Contactar,Valle del Cauca,Colombia,Comercial ordinario,78.5,1,78.5,2224.69
+2026-12-01,Banco Contactar,Valle del Cauca,Colombia,Crédito productivo,1071.4,133,1071.4,66083.618
+2026-12-01,Banco Contactar,Casanare,Colombia,Crédito productivo,743.9,79,743.9,42420.81
+2026-12-01,Banco Contactar,Putumayo,Colombia,Comercial ordinario,90.0,1,90.0,2550.6
+2026-12-01,Banco Contactar,Putumayo,Colombia,Crédito productivo,2808.2,353,2808.2,153623.095
+2026-12-01,Banco Davivienda,Antioquia,Colombia,Comercial ordinario,62294.72,1210,59953.18,1093577.3762
+2026-12-01,Banco Davivienda,Antioquia,Colombia,Comercial preferencial o corporativo,45297.4,14,45297.4,368570.0144
+2026-12-01,Banco Davivienda,Antioquia,Colombia,Consumo,295782.01,42628,259450.18,5598663.1294
+2026-12-01,Banco Davivienda,Antioquia,Colombia,Vivienda,29487.44,109,29487.44,436965.2081
+2026-12-01,Banco Davivienda,Atlántico,Colombia,Comercial ordinario,14427.42,490,13301.6,241378.2893
+2026-12-01,Banco Davivienda,Atlántico,Colombia,Comercial preferencial o corporativo,16960.27,15,16960.27,171499.7676
+2026-12-01,Banco Davivienda,Atlántico,Colombia,Consumo,124158.98,14054,113145.89,2331949.803
+2026-12-01,Banco Davivienda,Atlántico,Colombia,Vivienda,12389.91,44,12389.91,162904.1258
+2026-12-01,Banco Davivienda,Bogotá D.C.,Colombia,Comercial ordinario,1960349.03,6576,1943002.66,50045704.9537
+2026-12-01,Banco Davivienda,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,234375.22,94,234375.22,3062250.4468
+2026-12-01,Banco Davivienda,Bogotá D.C.,Colombia,Consumo,1315360.79,32418,1257255.16,26666421.7735
+2026-12-01,Banco Davivienda,Bogotá D.C.,Colombia,Vivienda,140865.36,212,140865.36,1927222.1145
+2026-12-01,Banco Davivienda,Bolívar,Colombia,Comercial ordinario,10110.5,352,9506.61,211226.8616
+2026-12-01,Banco Davivienda,Bolívar,Colombia,Comercial preferencial o corporativo,20620.34,7,20620.34,259525.2738
+2026-12-01,Banco Davivienda,Bolívar,Colombia,Consumo,64200.83,12587,57794.31,1237666.4154
+2026-12-01,Banco Davivienda,Bolívar,Colombia,Vivienda,7341.11,24,7341.11,106977.1778
+2026-12-01,Banco Davivienda,Boyacá,Colombia,Comercial ordinario,15884.36,702,14873.02,271102.3626
+2026-12-01,Banco Davivienda,Boyacá,Colombia,Consumo,80032.2,25435,61390.15,1333448.3231
+2026-12-01,Banco Davivienda,Boyacá,Colombia,Vivienda,2649.66,20,2649.66,38512.0051
+2026-12-01,Banco Davivienda,Caldas,Colombia,Comercial ordinario,25451.85,533,24581.41,588426.5192
+2026-12-01,Banco Davivienda,Caldas,Colombia,Comercial preferencial o corporativo,34302.6,5,34302.6,542401.925
+2026-12-01,Banco Davivienda,Caldas,Colombia,Consumo,67290.56,15586,52523.73,1052614.8027
+2026-12-01,Banco Davivienda,Caldas,Colombia,Vivienda,7272.87,26,7272.87,107544.058
+2026-12-01,Banco Davivienda,Caquetá,Colombia,Comercial ordinario,1069.36,72,965.17,22100.011
+2026-12-01,Banco Davivienda,Caquetá,Colombia,Consumo,9728.67,3428,7654.85,172498.4031
+2026-12-01,Banco Davivienda,Caquetá,Colombia,Vivienda,451.7,2,451.7,6713.8
+2026-12-01,Banco Davivienda,Cauca,Colombia,Comercial ordinario,1960.28,152,1787.22,39798.2739
+2026-12-01,Banco Davivienda,Cauca,Colombia,Consumo,23309.91,7188,19259.15,406485.063
+2026-12-01,Banco Davivienda,Cauca,Colombia,Vivienda,1555.49,7,1555.49,16521.8882
+2026-12-01,Banco Davivienda,Cesar,Colombia,Comercial ordinario,4009.82,191,3694.22,76846.8531
+2026-12-01,Banco Davivienda,Cesar,Colombia,Comercial preferencial o corporativo,1923.0,2,1923.0,15287.85
+2026-12-01,Banco Davivienda,Cesar,Colombia,Consumo,31510.4,8282,27145.58,619958.1909
+2026-12-01,Banco Davivienda,Cesar,Colombia,Vivienda,1131.55,7,1131.55,15272.9366
+2026-12-01,Banco Davivienda,Córdoba,Colombia,Comercial ordinario,3050.65,168,2892.97,53421.6915
+2026-12-01,Banco Davivienda,Córdoba,Colombia,Comercial preferencial o corporativo,621.23,2,621.23,6046.3654
+2026-12-01,Banco Davivienda,Córdoba,Colombia,Consumo,28948.13,8211,25057.22,577223.969
+2026-12-01,Banco Davivienda,Córdoba,Colombia,Vivienda,2098.7,11,2098.7,33221.65
+2026-12-01,Banco Davivienda,Cundinamarca,Colombia,Comercial ordinario,19414.86,797,18688.02,358887.2731
+2026-12-01,Banco Davivienda,Cundinamarca,Colombia,Comercial preferencial o corporativo,2715.42,4,2715.42,43754.1122
+2026-12-01,Banco Davivienda,Cundinamarca,Colombia,Consumo,130710.28,35846,110410.69,2571061.5597
+2026-12-01,Banco Davivienda,Cundinamarca,Colombia,Vivienda,54280.59,192,54280.59,737022.2048
+2026-12-01,Banco Davivienda,Chocó,Colombia,Comercial ordinario,556.83,32,546.62,14296.1854
+2026-12-01,Banco Davivienda,Chocó,Colombia,Consumo,2660.99,1581,1759.09,43058.5953
+2026-12-01,Banco Davivienda,Huila,Colombia,Comercial ordinario,6692.08,354,5801.38,118469.9141
+2026-12-01,Banco Davivienda,Huila,Colombia,Comercial preferencial o corporativo,912.0,3,912.0,6954.75
+2026-12-01,Banco Davivienda,Huila,Colombia,Consumo,54552.66,13375,44702.89,978045.2401
+2026-12-01,Banco Davivienda,Huila,Colombia,Vivienda,3120.23,13,3120.23,45879.7194
+2026-12-01,Banco Davivienda,La Guajira,Colombia,Comercial ordinario,171.19,49,108.77,2417.1613
+2026-12-01,Banco Davivienda,La Guajira,Colombia,Consumo,12232.59,4605,9378.65,223020.8595
+2026-12-01,Banco Davivienda,La Guajira,Colombia,Vivienda,677.4,4,677.4,10140.59
+2026-12-01,Banco Davivienda,Magdalena,Colombia,Comercial ordinario,23590.07,209,23355.16,391617.1818
+2026-12-01,Banco Davivienda,Magdalena,Colombia,Comercial preferencial o corporativo,50121.03,7,50121.03,583502.3589
+2026-12-01,Banco Davivienda,Magdalena,Colombia,Consumo,34445.55,9274,29849.2,677741.482
+2026-12-01,Banco Davivienda,Magdalena,Colombia,Vivienda,6323.77,22,6323.77,92904.6061
+2026-12-01,Banco Davivienda,Meta,Colombia,Comercial ordinario,4893.58,224,4649.77,101648.9634
+2026-12-01,Banco Davivienda,Meta,Colombia,Comercial preferencial o corporativo,8286.27,6,8286.27,61276.6755
+2026-12-01,Banco Davivienda,Meta,Colombia,Consumo,47479.77,9846,41898.21,936238.7434
+2026-12-01,Banco Davivienda,Meta,Colombia,Vivienda,8350.74,44,8350.74,124718.1973
+2026-12-01,Banco Davivienda,Nariño,Colombia,Comercial ordinario,3143.51,197,2744.74,62512.7712
+2026-12-01,Banco Davivienda,Nariño,Colombia,Comercial preferencial o corporativo,3165.0,3,3165.0,32416.75
+2026-12-01,Banco Davivienda,Nariño,Colombia,Consumo,38423.4,9535,31585.9,646553.1955
+2026-12-01,Banco Davivienda,Nariño,Colombia,Vivienda,3431.47,14,3431.47,50871.6069
+2026-12-01,Banco Davivienda,Norte de Santander,Colombia,Comercial ordinario,15121.25,358,14234.19,245005.5093
+2026-12-01,Banco Davivienda,Norte de Santander,Colombia,Comercial preferencial o corporativo,10635.41,5,10635.41,167305.8247
+2026-12-01,Banco Davivienda,Norte de Santander,Colombia,Consumo,57486.09,13081,49048.86,1080327.2753
+2026-12-01,Banco Davivienda,Norte de Santander,Colombia,Vivienda,2724.94,15,2724.94,38750.0759
+2026-12-01,Banco Davivienda,Quindío,Colombia,Comercial ordinario,5598.44,208,5332.59,124114.8863
+2026-12-01,Banco Davivienda,Quindío,Colombia,Comercial preferencial o corporativo,4766.88,4,4766.88,37266.7084
+2026-12-01,Banco Davivienda,Quindío,Colombia,Consumo,36641.98,8558,29964.55,626105.3502
+2026-12-01,Banco Davivienda,Quindío,Colombia,Vivienda,6653.51,24,6653.51,97558.7164
+2026-12-01,Banco Davivienda,Risaralda,Colombia,Comercial ordinario,10978.89,442,10125.71,177173.4543
+2026-12-01,Banco Davivienda,Risaralda,Colombia,Comercial preferencial o corporativo,11029.47,8,11029.47,122816.9765
+2026-12-01,Banco Davivienda,Risaralda,Colombia,Consumo,65926.17,11374,57703.46,1271075.6384
+2026-12-01,Banco Davivienda,Risaralda,Colombia,Vivienda,5466.58,25,5466.58,74373.4168
+2026-12-01,Banco Davivienda,Santander,Colombia,Comercial ordinario,30120.42,882,28291.45,560448.6555
+2026-12-01,Banco Davivienda,Santander,Colombia,Comercial preferencial o corporativo,13916.11,4,13916.11,254063.227
+2026-12-01,Banco Davivienda,Santander,Colombia,Consumo,136326.65,26084,117582.8,2553728.5779
+2026-12-01,Banco Davivienda,Santander,Colombia,Vivienda,5217.47,29,5217.47,78814.3246
+2026-12-01,Banco Davivienda,Sucre,Colombia,Comercial ordinario,1664.46,90,1554.92,29885.2166
+2026-12-01,Banco Davivienda,Sucre,Colombia,Comercial preferencial o corporativo,4150.01,2,4150.01,66388.8489
+2026-12-01,Banco Davivienda,Sucre,Colombia,Consumo,15732.25,5579,12267.59,277697.0303
+2026-12-01,Banco Davivienda,Sucre,Colombia,Vivienda,475.53,5,475.53,7125.0738
+2026-12-01,Banco Davivienda,Tolima,Colombia,Comercial ordinario,10788.31,477,10099.98,186557.0812
+2026-12-01,Banco Davivienda,Tolima,Colombia,Comercial preferencial o corporativo,21009.61,14,21009.61,196792.4237
+2026-12-01,Banco Davivienda,Tolima,Colombia,Consumo,66160.84,18204,53527.85,1160181.7382
+2026-12-01,Banco Davivienda,Tolima,Colombia,Vivienda,9614.78,48,9614.78,132298.2978
+2026-12-01,Banco Davivienda,Valle del Cauca,Colombia,Comercial ordinario,88466.39,1032,86888.0,2072609.1437
+2026-12-01,Banco Davivienda,Valle del Cauca,Colombia,Comercial preferencial o corporativo,101337.12,15,101337.12,1404112.3699
+2026-12-01,Banco Davivienda,Valle del Cauca,Colombia,Consumo,229063.89,31205,206718.09,4496028.3464
+2026-12-01,Banco Davivienda,Valle del Cauca,Colombia,Vivienda,32527.8,111,32527.8,439496.3469
+2026-12-01,Banco Davivienda,Arauca,Colombia,Comercial ordinario,79113.63,103,79067.55,1749823.2717
+2026-12-01,Banco Davivienda,Arauca,Colombia,Consumo,8281.79,2964,7017.39,166427.8242
+2026-12-01,Banco Davivienda,Arauca,Colombia,Vivienda,217.4,2,217.4,3330.65
+2026-12-01,Banco Davivienda,Casanare,Colombia,Comercial ordinario,7005.25,29,6946.81,129385.9834
+2026-12-01,Banco Davivienda,Casanare,Colombia,Consumo,7805.58,3073,6534.77,149441.2811
+2026-12-01,Banco Davivienda,Casanare,Colombia,Vivienda,65.0,1,65.0,1023.75
+2026-12-01,Banco Davivienda,Putumayo,Colombia,Comercial ordinario,39.78,32,15.15,439.4696
+2026-12-01,Banco Davivienda,Putumayo,Colombia,Consumo,1884.58,1321,1272.41,30230.0093
+2026-12-01,Banco Davivienda,San Andrés,Colombia,Comercial ordinario,239.87,27,174.5,4698.3841
+2026-12-01,Banco Davivienda,San Andrés,Colombia,Consumo,4158.7,1334,3426.04,82373.3798
+2026-12-01,Banco Davivienda,Amazonas,Colombia,Comercial ordinario,13.42,8,3.96,115.1598
+2026-12-01,Banco Davivienda,Amazonas,Colombia,Consumo,538.3,358,391.16,9846.2932
+2026-12-01,Banco Davivienda,Guainía,Colombia,Comercial ordinario,0.04,1,0.04,1.2309
+2026-12-01,Banco Davivienda,Guainía,Colombia,Consumo,161.81,147,117.74,2895.9054
+2026-12-01,Banco Davivienda,Guaviare,Colombia,Comercial ordinario,3.41,4,2.1,61.4142
+2026-12-01,Banco Davivienda,Guaviare,Colombia,Consumo,688.07,486,447.41,11362.5567
+2026-12-01,Banco Davivienda,Vaupés,Colombia,Comercial ordinario,0.25,2,0.0,0.0
+2026-12-01,Banco Davivienda,Vaupés,Colombia,Consumo,72.91,88,56.27,1342.2904
+2026-12-01,Banco Davivienda,Vichada,Colombia,Comercial ordinario,15.98,3,0.0,0.0
+2026-12-01,Banco Davivienda,Vichada,Colombia,Consumo,277.99,271,170.92,3924.8565
+2026-12-01,Banco Falabella,Antioquia,Colombia,Consumo,68293.81,8617,36957.67,998595.5467
+2026-12-01,Banco Falabella,Atlántico,Colombia,Consumo,26424.12,3771,15503.78,428818.8755
+2026-12-01,Banco Falabella,Bogotá D.C.,Colombia,Consumo,398902.98,16677,240377.34,6521124.021
+2026-12-01,Banco Falabella,Bolívar,Colombia,Consumo,17938.11,2784,10512.07,291517.2411
+2026-12-01,Banco Falabella,Boyacá,Colombia,Consumo,3332.99,914,1909.34,50176.849
+2026-12-01,Banco Falabella,Caldas,Colombia,Consumo,8780.21,1937,4743.39,126483.6014
+2026-12-01,Banco Falabella,Cesar,Colombia,Consumo,4311.71,1150,2563.25,70810.6732
+2026-12-01,Banco Falabella,Córdoba,Colombia,Consumo,6161.4,1309,3397.63,92979.0576
+2026-12-01,Banco Falabella,Cundinamarca,Colombia,Consumo,24319.63,5233,13819.11,373578.5533
+2026-12-01,Banco Falabella,Huila,Colombia,Consumo,4649.66,1318,2951.86,77532.238
+2026-12-01,Banco Falabella,Magdalena,Colombia,Consumo,4368.69,1719,2688.82,74702.5561
+2026-12-01,Banco Falabella,Meta,Colombia,Consumo,13723.05,2720,8911.15,238205.0493
+2026-12-01,Banco Falabella,Norte de Santander,Colombia,Consumo,9741.88,2374,5827.83,156940.593
+2026-12-01,Banco Falabella,Quindío,Colombia,Consumo,3294.18,1447,1862.41,49989.6681
+2026-12-01,Banco Falabella,Risaralda,Colombia,Consumo,15646.2,3059,8062.5,220397.638
+2026-12-01,Banco Falabella,Santander,Colombia,Consumo,21960.96,4392,11938.7,328343.5103
+2026-12-01,Banco Falabella,Tolima,Colombia,Consumo,15707.8,2874,9141.89,248109.387
+2026-12-01,Banco Falabella,Valle del Cauca,Colombia,Consumo,47910.57,6380,26610.79,730073.0182
+2026-12-01,Banco Falabella,Casanare,Colombia,Consumo,2812.61,1092,1673.81,46062.7431
+2026-12-01,Banco GNB Sudameris,Antioquia,Colombia,Comercial ordinario,507.16,38,507.16,11041.801
+2026-12-01,Banco GNB Sudameris,Antioquia,Colombia,Comercial preferencial o corporativo,6500.0,1,6500.0,114855.0
+2026-12-01,Banco GNB Sudameris,Antioquia,Colombia,Consumo,12851.67,283,12851.67,250866.8435
+2026-12-01,Banco GNB Sudameris,Antioquia,Colombia,Vivienda,110.7,1,110.7,450.549
+2026-12-01,Banco GNB Sudameris,Atlántico,Colombia,Comercial ordinario,13077.85,63,13077.85,262629.0409
+2026-12-01,Banco GNB Sudameris,Atlántico,Colombia,Consumo,8628.11,250,8628.11,174396.1415
+2026-12-01,Banco GNB Sudameris,Bogotá D.C.,Colombia,Comercial ordinario,6758.8,621,6758.8,155843.1782
+2026-12-01,Banco GNB Sudameris,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,13369.0,2,13369.0,208065.81
+2026-12-01,Banco GNB Sudameris,Bogotá D.C.,Colombia,Consumo,35362.71,1111,35362.71,729460.0933
+2026-12-01,Banco GNB Sudameris,Bogotá D.C.,Colombia,Vivienda,774.9,3,774.9,3153.843
+2026-12-01,Banco GNB Sudameris,Bolívar,Colombia,Comercial ordinario,977.8,78,977.8,20674.2552
+2026-12-01,Banco GNB Sudameris,Bolívar,Colombia,Consumo,4885.11,308,4885.11,100020.2677
+2026-12-01,Banco GNB Sudameris,Boyacá,Colombia,Comercial ordinario,204.44,40,204.44,5310.2544
+2026-12-01,Banco GNB Sudameris,Boyacá,Colombia,Consumo,790.2,64,790.2,16929.5334
+2026-12-01,Banco GNB Sudameris,Caldas,Colombia,Comercial ordinario,2312.36,15,2312.36,55289.7206
+2026-12-01,Banco GNB Sudameris,Caldas,Colombia,Comercial preferencial o corporativo,5900.0,1,5900.0,97409.0
+2026-12-01,Banco GNB Sudameris,Caldas,Colombia,Consumo,3175.36,219,3175.36,64990.9848
+2026-12-01,Banco GNB Sudameris,Cauca,Colombia,Consumo,1076.65,26,1076.65,20899.1819
+2026-12-01,Banco GNB Sudameris,Córdoba,Colombia,Comercial ordinario,452.87,6,452.87,8192.9827
+2026-12-01,Banco GNB Sudameris,Córdoba,Colombia,Consumo,2143.44,31,2143.44,42120.4717
+2026-12-01,Banco GNB Sudameris,Cundinamarca,Colombia,Comercial ordinario,1040.95,4,1040.95,29157.1112
+2026-12-01,Banco GNB Sudameris,Cundinamarca,Colombia,Consumo,44.63,23,44.63,1240.6313
+2026-12-01,Banco GNB Sudameris,Magdalena,Colombia,Comercial ordinario,2457.65,26,2457.65,58326.6885
+2026-12-01,Banco GNB Sudameris,Magdalena,Colombia,Consumo,2244.83,48,2244.83,44408.7194
+2026-12-01,Banco GNB Sudameris,Nariño,Colombia,Comercial ordinario,41.04,13,41.04,1105.0113
+2026-12-01,Banco GNB Sudameris,Nariño,Colombia,Consumo,1099.05,141,1099.05,23332.9182
+2026-12-01,Banco GNB Sudameris,Norte de Santander,Colombia,Comercial ordinario,0.0,1,0.0,0.0002
+2026-12-01,Banco GNB Sudameris,Quindío,Colombia,Comercial ordinario,2.92,4,2.92,76.1741
+2026-12-01,Banco GNB Sudameris,Quindío,Colombia,Consumo,1474.03,28,1474.03,25973.8464
+2026-12-01,Banco GNB Sudameris,Risaralda,Colombia,Comercial ordinario,29.6,19,29.6,811.7043
+2026-12-01,Banco GNB Sudameris,Risaralda,Colombia,Consumo,2431.24,192,2431.24,49704.1186
+2026-12-01,Banco GNB Sudameris,Santander,Colombia,Comercial ordinario,2805.61,29,2805.61,78542.4042
+2026-12-01,Banco GNB Sudameris,Santander,Colombia,Consumo,5888.4,309,5888.4,115703.725
+2026-12-01,Banco GNB Sudameris,Santander,Colombia,Vivienda,110.7,1,110.7,450.549
+2026-12-01,Banco GNB Sudameris,Tolima,Colombia,Comercial ordinario,6.47,4,6.47,171.6968
+2026-12-01,Banco GNB Sudameris,Tolima,Colombia,Consumo,2555.39,46,2555.39,49026.5717
+2026-12-01,Banco GNB Sudameris,Tolima,Colombia,Vivienda,80.0,1,80.0,750.4
+2026-12-01,Banco GNB Sudameris,Valle del Cauca,Colombia,Comercial ordinario,110831.02,49,110831.02,2911316.0468
+2026-12-01,Banco GNB Sudameris,Valle del Cauca,Colombia,Consumo,10439.4,374,10439.4,205712.9356
+2026-12-01,Banco GNB Sudameris,Valle del Cauca,Colombia,Vivienda,221.4,2,221.4,901.098
+2026-12-01,Banco J.P: Morgan Colombia,Valle del Cauca,Colombia,Comercial ordinario,1.16,1,1.16,16.6193
+2026-12-01,Banco Mundo Mujer,Antioquia,Colombia,Consumo,3.3,2,3.3,96.591
+2026-12-01,Banco Mundo Mujer,Antioquia,Colombia,Crédito productivo,94.8,30,94.8,6251.755
+2026-12-01,Banco Mundo Mujer,Atlántico,Colombia,Comercial ordinario,332.6,9,332.6,9217.552
+2026-12-01,Banco Mundo Mujer,Atlántico,Colombia,Consumo,374.05,58,374.05,10736.321
+2026-12-01,Banco Mundo Mujer,Atlántico,Colombia,Crédito productivo,4661.51,860,4661.51,262628.589
+2026-12-01,Banco Mundo Mujer,Bogotá D.C.,Colombia,Comercial ordinario,2709.5,71,2709.5,66575.212
+2026-12-01,Banco Mundo Mujer,Bogotá D.C.,Colombia,Consumo,961.15,57,961.15,27644.4455
+2026-12-01,Banco Mundo Mujer,Bogotá D.C.,Colombia,Crédito productivo,5678.78,657,5678.78,284170.0786
+2026-12-01,Banco Mundo Mujer,Bolívar,Colombia,Comercial ordinario,351.32,5,351.32,10185.3004
+2026-12-01,Banco Mundo Mujer,Bolívar,Colombia,Consumo,315.3,29,315.3,9157.007
+2026-12-01,Banco Mundo Mujer,Bolívar,Colombia,Crédito productivo,3697.18,562,3697.18,192644.0623
+2026-12-01,Banco Mundo Mujer,Boyacá,Colombia,Comercial ordinario,356.25,10,356.25,10257.6195
+2026-12-01,Banco Mundo Mujer,Boyacá,Colombia,Consumo,576.1,80,576.1,16572.269
+2026-12-01,Banco Mundo Mujer,Boyacá,Colombia,Crédito productivo,1590.87,321,1590.87,86005.0436
+2026-12-01,Banco Mundo Mujer,Caldas,Colombia,Comercial ordinario,11.5,1,11.5,336.605
+2026-12-01,Banco Mundo Mujer,Caldas,Colombia,Consumo,147.45,28,147.45,4214.643
+2026-12-01,Banco Mundo Mujer,Caldas,Colombia,Crédito productivo,766.99,144,766.99,43931.002
+2026-12-01,Banco Mundo Mujer,Caquetá,Colombia,Consumo,243.5,27,243.5,7040.31
+2026-12-01,Banco Mundo Mujer,Caquetá,Colombia,Crédito productivo,672.26,146,672.26,37762.3133
+2026-12-01,Banco Mundo Mujer,Cauca,Colombia,Comercial ordinario,893.4,18,893.4,20338.1507
+2026-12-01,Banco Mundo Mujer,Cauca,Colombia,Consumo,1523.95,146,1523.95,43799.5173
+2026-12-01,Banco Mundo Mujer,Cauca,Colombia,Crédito productivo,7030.37,1123,7030.37,363468.4058
+2026-12-01,Banco Mundo Mujer,Cesar,Colombia,Comercial ordinario,638.9,17,638.9,17785.753
+2026-12-01,Banco Mundo Mujer,Cesar,Colombia,Consumo,514.4,59,514.4,14936.146
+2026-12-01,Banco Mundo Mujer,Cesar,Colombia,Crédito productivo,2628.97,587,2628.97,150666.9164
+2026-12-01,Banco Mundo Mujer,Córdoba,Colombia,Comercial ordinario,25.49,3,25.49,746.0923
+2026-12-01,Banco Mundo Mujer,Córdoba,Colombia,Consumo,204.3,24,204.3,5925.498
+2026-12-01,Banco Mundo Mujer,Córdoba,Colombia,Crédito productivo,1998.44,376,1998.44,111603.1459
+2026-12-01,Banco Mundo Mujer,Cundinamarca,Colombia,Comercial ordinario,1133.84,23,1133.84,29032.3336
+2026-12-01,Banco Mundo Mujer,Cundinamarca,Colombia,Consumo,1238.96,190,1238.96,35659.7769
+2026-12-01,Banco Mundo Mujer,Cundinamarca,Colombia,Crédito productivo,5285.95,874,5285.95,284325.479
+2026-12-01,Banco Mundo Mujer,Huila,Colombia,Comercial ordinario,213.1,8,213.1,6232.787
+2026-12-01,Banco Mundo Mujer,Huila,Colombia,Consumo,766.9,110,766.9,22053.3085
+2026-12-01,Banco Mundo Mujer,Huila,Colombia,Crédito productivo,4735.31,859,4735.31,250691.9225
+2026-12-01,Banco Mundo Mujer,La Guajira,Colombia,Comercial ordinario,2.2,1,2.2,62.348
+2026-12-01,Banco Mundo Mujer,La Guajira,Colombia,Consumo,91.1,15,91.1,2637.607
+2026-12-01,Banco Mundo Mujer,La Guajira,Colombia,Crédito productivo,781.82,161,781.82,46000.558
+2026-12-01,Banco Mundo Mujer,Magdalena,Colombia,Comercial ordinario,431.9,10,431.9,11777.213
+2026-12-01,Banco Mundo Mujer,Magdalena,Colombia,Consumo,251.9,36,251.9,7315.456
+2026-12-01,Banco Mundo Mujer,Magdalena,Colombia,Crédito productivo,2453.27,440,2453.27,135280.6642
+2026-12-01,Banco Mundo Mujer,Meta,Colombia,Comercial ordinario,531.77,22,531.77,14944.1329
+2026-12-01,Banco Mundo Mujer,Meta,Colombia,Consumo,785.1,105,785.1,22622.704
+2026-12-01,Banco Mundo Mujer,Meta,Colombia,Crédito productivo,5338.37,722,5338.37,270066.3398
+2026-12-01,Banco Mundo Mujer,Nariño,Colombia,Comercial ordinario,1929.99,30,1929.99,50974.2803
+2026-12-01,Banco Mundo Mujer,Nariño,Colombia,Consumo,1311.76,128,1311.76,37676.6392
+2026-12-01,Banco Mundo Mujer,Nariño,Colombia,Crédito productivo,9669.39,1662,9669.39,509484.1283
+2026-12-01,Banco Mundo Mujer,Norte de Santander,Colombia,Consumo,33.2,3,33.2,971.764
+2026-12-01,Banco Mundo Mujer,Norte de Santander,Colombia,Crédito productivo,122.1,29,122.1,7896.7475
+2026-12-01,Banco Mundo Mujer,Quindío,Colombia,Comercial ordinario,16.0,1,16.0,453.44
+2026-12-01,Banco Mundo Mujer,Quindío,Colombia,Consumo,314.75,55,314.75,9070.1765
+2026-12-01,Banco Mundo Mujer,Quindío,Colombia,Crédito productivo,1481.64,297,1481.64,82686.4756
+2026-12-01,Banco Mundo Mujer,Risaralda,Colombia,Comercial ordinario,533.1,7,533.1,13530.231
+2026-12-01,Banco Mundo Mujer,Risaralda,Colombia,Consumo,524.44,66,524.44,14574.0149
+2026-12-01,Banco Mundo Mujer,Risaralda,Colombia,Crédito productivo,1611.42,263,1611.42,84586.5005
+2026-12-01,Banco Mundo Mujer,Santander,Colombia,Comercial ordinario,389.41,17,389.41,11290.3712
+2026-12-01,Banco Mundo Mujer,Santander,Colombia,Consumo,474.3,83,474.3,13709.651
+2026-12-01,Banco Mundo Mujer,Santander,Colombia,Crédito productivo,3103.64,522,3103.64,170092.1518
+2026-12-01,Banco Mundo Mujer,Sucre,Colombia,Comercial ordinario,215.0,2,215.0,4439.05
+2026-12-01,Banco Mundo Mujer,Sucre,Colombia,Consumo,134.9,16,134.9,3913.908
+2026-12-01,Banco Mundo Mujer,Sucre,Colombia,Crédito productivo,1489.89,305,1489.89,85228.5335
+2026-12-01,Banco Mundo Mujer,Tolima,Colombia,Comercial ordinario,710.98,23,710.98,19555.5366
+2026-12-01,Banco Mundo Mujer,Tolima,Colombia,Consumo,1431.72,143,1431.72,41041.4676
+2026-12-01,Banco Mundo Mujer,Tolima,Colombia,Crédito productivo,5468.83,883,5468.83,286816.9045
+2026-12-01,Banco Mundo Mujer,Valle del Cauca,Colombia,Comercial ordinario,1385.69,26,1385.69,34852.105
+2026-12-01,Banco Mundo Mujer,Valle del Cauca,Colombia,Consumo,2355.3,268,2355.3,67632.3762
+2026-12-01,Banco Mundo Mujer,Valle del Cauca,Colombia,Crédito productivo,8357.86,1283,8357.86,438932.4698
+2026-12-01,Banco Mundo Mujer,Arauca,Colombia,Crédito productivo,13.7,4,13.7,882.79
+2026-12-01,Banco Mundo Mujer,Casanare,Colombia,Comercial ordinario,40.0,1,40.0,1170.8
+2026-12-01,Banco Mundo Mujer,Casanare,Colombia,Consumo,326.7,42,326.7,9410.014
+2026-12-01,Banco Mundo Mujer,Casanare,Colombia,Crédito productivo,1311.54,230,1311.54,71331.1583
+2026-12-01,Banco Mundo Mujer,Putumayo,Colombia,Comercial ordinario,9.11,1,9.11,266.5912
+2026-12-01,Banco Mundo Mujer,Putumayo,Colombia,Consumo,404.2,56,404.2,11699.074
+2026-12-01,Banco Mundo Mujer,Putumayo,Colombia,Crédito productivo,1658.06,335,1658.06,91742.8431
+2026-12-01,Banco Pichincha,Antioquia,Colombia,Comercial ordinario,83283.34,5,83283.34,1124984.8947
+2026-12-01,Banco Pichincha,Antioquia,Colombia,Comercial preferencial o corporativo,26449.0,2,26449.0,347110.5217
+2026-12-01,Banco Pichincha,Antioquia,Colombia,Consumo,5777.74,41,5777.74,84802.225
+2026-12-01,Banco Pichincha,Atlántico,Colombia,Consumo,3722.44,31,3722.44,59115.8252
+2026-12-01,Banco Pichincha,Bogotá D.C.,Colombia,Comercial ordinario,131277.09,58,131277.09,1728602.4281
+2026-12-01,Banco Pichincha,Bogotá D.C.,Colombia,Consumo,61571.11,174,61571.11,979342.1979
+2026-12-01,Banco Pichincha,Bolívar,Colombia,Consumo,461.43,6,461.43,7375.9334
+2026-12-01,Banco Pichincha,Caldas,Colombia,Consumo,2213.19,16,2213.19,34016.7129
+2026-12-01,Banco Pichincha,Córdoba,Colombia,Consumo,1472.11,10,1472.11,22290.6428
+2026-12-01,Banco Pichincha,Huila,Colombia,Consumo,2985.53,22,2985.53,44983.8721
+2026-12-01,Banco Pichincha,Nariño,Colombia,Consumo,2841.2,26,2841.2,43429.3868
+2026-12-01,Banco Pichincha,Norte de Santander,Colombia,Consumo,1895.61,13,1895.61,28074.6151
+2026-12-01,Banco Pichincha,Risaralda,Colombia,Consumo,1721.13,21,1721.13,25228.7131
+2026-12-01,Banco Pichincha,Santander,Colombia,Consumo,1961.48,18,1961.48,30342.0167
+2026-12-01,Banco Pichincha,Tolima,Colombia,Consumo,3451.92,29,3451.92,51819.4042
+2026-12-01,Banco Pichincha,Valle del Cauca,Colombia,Consumo,2679.07,24,2679.07,40735.2558
+2026-12-01,Banco Popular,Antioquia,Colombia,Comercial ordinario,26091.43,23,26054.4,381244.7448
+2026-12-01,Banco Popular,Antioquia,Colombia,Consumo,29573.68,1628,27362.42,505854.4289
+2026-12-01,Banco Popular,Atlántico,Colombia,Comercial ordinario,1250.04,27,1156.32,19376.1841
+2026-12-01,Banco Popular,Atlántico,Colombia,Consumo,8537.27,357,7932.07,148534.3912
+2026-12-01,Banco Popular,Bogotá D.C.,Colombia,Comercial ordinario,167875.64,43,167835.82,2402042.7418
+2026-12-01,Banco Popular,Bogotá D.C.,Colombia,Consumo,46837.01,1678,40305.83,767348.5331
+2026-12-01,Banco Popular,Bogotá D.C.,Colombia,Vivienda,1477.5,4,1477.5,8416.5277
+2026-12-01,Banco Popular,Bolívar,Colombia,Consumo,5849.44,264,5458.37,103159.0798
+2026-12-01,Banco Popular,Boyacá,Colombia,Comercial ordinario,0.74,2,0.0,0.0
+2026-12-01,Banco Popular,Boyacá,Colombia,Consumo,5683.01,507,5182.4,100012.1811
+2026-12-01,Banco Popular,Caldas,Colombia,Consumo,5883.24,213,5676.4,94772.6918
+2026-12-01,Banco Popular,Caquetá,Colombia,Consumo,967.4,121,811.75,17762.3524
+2026-12-01,Banco Popular,Cauca,Colombia,Consumo,2158.37,114,2023.59,37952.5051
+2026-12-01,Banco Popular,Cesar,Colombia,Consumo,4673.29,145,4602.09,82688.7496
+2026-12-01,Banco Popular,Córdoba,Colombia,Comercial ordinario,11168.6,1,11168.6,158929.1919
+2026-12-01,Banco Popular,Córdoba,Colombia,Consumo,5633.81,200,5495.85,101131.9502
+2026-12-01,Banco Popular,Cundinamarca,Colombia,Comercial ordinario,2.73,5,0.43,12.5698
+2026-12-01,Banco Popular,Cundinamarca,Colombia,Consumo,9212.11,1104,8376.06,162120.5969
+2026-12-01,Banco Popular,Chocó,Colombia,Consumo,2521.31,75,2451.79,42379.4995
+2026-12-01,Banco Popular,Huila,Colombia,Consumo,4718.03,423,4450.94,83595.6558
+2026-12-01,Banco Popular,La Guajira,Colombia,Consumo,3566.4,128,3512.85,64287.5042
+2026-12-01,Banco Popular,Magdalena,Colombia,Consumo,8432.24,207,8178.06,148094.8582
+2026-12-01,Banco Popular,Meta,Colombia,Consumo,4995.17,314,4754.03,89739.4362
+2026-12-01,Banco Popular,Nariño,Colombia,Consumo,3245.36,299,3069.34,58727.1935
+2026-12-01,Banco Popular,Norte de Santander,Colombia,Consumo,5550.38,257,5337.36,100534.2474
+2026-12-01,Banco Popular,Risaralda,Colombia,Consumo,4544.49,263,4296.03,73371.5255
+2026-12-01,Banco Popular,Santander,Colombia,Comercial ordinario,284.38,8,280.0,4404.4
+2026-12-01,Banco Popular,Santander,Colombia,Consumo,15114.48,1207,13985.89,261678.1473
+2026-12-01,Banco Popular,Sucre,Colombia,Consumo,2869.7,114,2808.78,50812.3169
+2026-12-01,Banco Popular,Tolima,Colombia,Consumo,9942.71,545,9206.31,176113.7637
+2026-12-01,Banco Popular,Valle del Cauca,Colombia,Comercial ordinario,29250.11,15,29247.49,442918.2646
+2026-12-01,Banco Popular,Valle del Cauca,Colombia,Consumo,25674.81,1358,23349.63,436708.919
+2026-12-01,Banco Popular,Arauca,Colombia,Consumo,1338.35,94,1276.06,22880.4543
+2026-12-01,Banco Popular,Casanare,Colombia,Consumo,1228.22,122,1151.65,21642.0506
+2026-12-01,Banco Popular,Putumayo,Colombia,Consumo,1772.88,193,1699.69,33099.7414
+2026-12-01,Banco Popular,Amazonas,Colombia,Consumo,212.05,55,183.32,3830.7613
+2026-12-01,Banco Popular,Guaviare,Colombia,Consumo,1087.03,99,998.2,20041.202
+2026-12-01,Banco Santander,Antioquia,Colombia,Crédito productivo,2116.73,274,2116.73,118128.7043
+2026-12-01,Banco Santander,Bogotá D.C.,Colombia,Comercial ordinario,4517.77,2,4517.77,76951.1286
+2026-12-01,Banco Santander,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,428285.31,228,428285.31,6905865.8809
+2026-12-01,Banco Santander,Bogotá D.C.,Colombia,Comercial tesoreria,359950.11,209,359950.11,4356048.519
+2026-12-01,Banco Santander,Bogotá D.C.,Colombia,Consumo,173911.08,504,172891.92,3110558.8655
+2026-12-01,Banco Santander,Bolívar,Colombia,Crédito productivo,15.97,2,15.97,651.8846
+2026-12-01,Banco Santander,Boyacá,Colombia,Crédito productivo,1799.43,272,1799.43,92452.0087
+2026-12-01,Banco Santander,Caldas,Colombia,Crédito productivo,362.07,60,362.07,21737.2669
+2026-12-01,Banco Santander,Cauca,Colombia,Crédito productivo,1617.36,281,1617.36,90423.088
+2026-12-01,Banco Santander,Córdoba,Colombia,Crédito productivo,313.28,58,313.28,19768.0474
+2026-12-01,Banco Santander,Cundinamarca,Colombia,Crédito productivo,2565.15,390,2565.15,142038.5667
+2026-12-01,Banco Santander,Huila,Colombia,Crédito productivo,1000.83,198,1000.83,58244.3398
+2026-12-01,Banco Santander,Meta,Colombia,Crédito productivo,596.0,91,596.0,30361.3669
+2026-12-01,Banco Santander,Nariño,Colombia,Crédito productivo,1503.24,284,1503.24,86989.4937
+2026-12-01,Banco Santander,Norte de Santander,Colombia,Crédito productivo,27.71,6,27.71,1469.5936
+2026-12-01,Banco Santander,Quindío,Colombia,Crédito productivo,404.28,49,404.28,21291.6046
+2026-12-01,Banco Santander,Risaralda,Colombia,Crédito productivo,547.52,83,547.52,32374.4468
+2026-12-01,Banco Santander,Santander,Colombia,Crédito productivo,845.63,131,845.63,42861.3325
+2026-12-01,Banco Santander,Tolima,Colombia,Crédito productivo,742.66,116,742.66,44397.2964
+2026-12-01,Banco Santander,Valle del Cauca,Colombia,Crédito productivo,1055.46,173,1055.46,64851.2895
+2026-12-01,Banco Santander,Arauca,Colombia,Crédito productivo,692.52,111,692.52,36098.2208
+2026-12-01,Banco Santander,Casanare,Colombia,Crédito productivo,727.4,96,727.4,37979.8839
+2026-12-01,Banco Santander,Putumayo,Colombia,Crédito productivo,50.97,14,50.97,3500.867
+2026-12-01,Banco Serfinanza,Antioquia,Colombia,Comercial ordinario,2827.33,31,2827.33,56078.1779
+2026-12-01,Banco Serfinanza,Antioquia,Colombia,Consumo,2727.77,1916,2727.77,76300.9826
+2026-12-01,Banco Serfinanza,Atlántico,Colombia,Comercial ordinario,21297.5,320,21297.5,425202.7153
+2026-12-01,Banco Serfinanza,Atlántico,Colombia,Consumo,37361.34,4683,37350.89,1010732.3603
+2026-12-01,Banco Serfinanza,Atlántico,Colombia,Vivienda,218.4,1,218.4,2640.456
+2026-12-01,Banco Serfinanza,Bogotá D.C.,Colombia,Comercial ordinario,20881.01,108,20881.01,339245.2302
+2026-12-01,Banco Serfinanza,Bogotá D.C.,Colombia,Consumo,11211.82,1372,11209.98,305129.7136
+2026-12-01,Banco Serfinanza,Bolívar,Colombia,Comercial ordinario,3686.23,56,3686.23,67540.5624
+2026-12-01,Banco Serfinanza,Bolívar,Colombia,Consumo,9078.12,2623,9078.12,257978.7738
+2026-12-01,Banco Serfinanza,Boyacá,Colombia,Consumo,497.2,393,497.2,13816.8713
+2026-12-01,Banco Serfinanza,Caldas,Colombia,Consumo,928.06,633,928.06,26336.9663
+2026-12-01,Banco Serfinanza,Caquetá,Colombia,Consumo,64.44,50,64.44,1790.3757
+2026-12-01,Banco Serfinanza,Cauca,Colombia,Consumo,1567.39,694,1567.39,44523.7368
+2026-12-01,Banco Serfinanza,Cesar,Colombia,Comercial ordinario,1418.02,16,1418.02,28437.7232
+2026-12-01,Banco Serfinanza,Cesar,Colombia,Consumo,5103.44,2213,5103.44,144397.4209
+2026-12-01,Banco Serfinanza,Córdoba,Colombia,Comercial ordinario,35.83,19,35.83,1033.2346
+2026-12-01,Banco Serfinanza,Córdoba,Colombia,Consumo,6007.31,2692,6007.31,170275.1099
+2026-12-01,Banco Serfinanza,Cundinamarca,Colombia,Comercial ordinario,26.44,18,26.44,769.8612
+2026-12-01,Banco Serfinanza,Cundinamarca,Colombia,Consumo,2247.26,2081,2247.26,63647.8695
+2026-12-01,Banco Serfinanza,Chocó,Colombia,Consumo,192.6,202,192.6,5487.0884
+2026-12-01,Banco Serfinanza,Huila,Colombia,Consumo,2618.3,1113,2618.3,73744.8647
+2026-12-01,Banco Serfinanza,La Guajira,Colombia,Consumo,1909.43,1218,1909.43,54555.5248
+2026-12-01,Banco Serfinanza,Magdalena,Colombia,Comercial ordinario,842.79,40,842.79,20094.6204
+2026-12-01,Banco Serfinanza,Magdalena,Colombia,Consumo,6531.13,2028,6531.13,185890.424
+2026-12-01,Banco Serfinanza,Meta,Colombia,Consumo,482.29,293,482.29,13721.7696
+2026-12-01,Banco Serfinanza,Nariño,Colombia,Consumo,16.78,29,16.78,481.7136
+2026-12-01,Banco Serfinanza,Norte de Santander,Colombia,Comercial ordinario,16.59,4,16.59,484.8119
+2026-12-01,Banco Serfinanza,Norte de Santander,Colombia,Consumo,2591.51,964,2591.51,73538.8195
+2026-12-01,Banco Serfinanza,Quindío,Colombia,Comercial ordinario,15.08,6,15.08,429.2017
+2026-12-01,Banco Serfinanza,Quindío,Colombia,Consumo,1198.63,648,1198.63,33407.917
+2026-12-01,Banco Serfinanza,Risaralda,Colombia,Comercial ordinario,1005.55,17,1005.55,18113.6901
+2026-12-01,Banco Serfinanza,Risaralda,Colombia,Consumo,1047.06,636,1047.06,28409.3641
+2026-12-01,Banco Serfinanza,Santander,Colombia,Comercial ordinario,710.17,35,710.17,17696.5449
+2026-12-01,Banco Serfinanza,Santander,Colombia,Consumo,678.63,398,678.63,17048.3241
+2026-12-01,Banco Serfinanza,Sucre,Colombia,Comercial ordinario,376.03,8,376.03,8212.486
+2026-12-01,Banco Serfinanza,Sucre,Colombia,Consumo,3481.49,1541,3481.49,99048.6277
+2026-12-01,Banco Serfinanza,Tolima,Colombia,Comercial ordinario,90.37,7,90.37,2555.6632
+2026-12-01,Banco Serfinanza,Tolima,Colombia,Consumo,1398.44,837,1398.44,38443.4219
+2026-12-01,Banco Serfinanza,Valle del Cauca,Colombia,Comercial ordinario,5114.46,66,5114.46,91687.1576
+2026-12-01,Banco Serfinanza,Valle del Cauca,Colombia,Consumo,6138.05,3185,6138.05,172858.6908
+2026-12-01,Banco Serfinanza,Arauca,Colombia,Consumo,9.42,14,9.42,274.5228
+2026-12-01,Banco Serfinanza,Casanare,Colombia,Comercial ordinario,0.5,1,0.5,14.1205
+2026-12-01,Banco Serfinanza,Casanare,Colombia,Consumo,536.27,347,536.27,15177.771
+2026-12-01,Banco Serfinanza,Putumayo,Colombia,Consumo,3.95,14,3.95,114.7971
+2026-12-01,Banco Serfinanza,San Andrés,Colombia,Consumo,10.03,32,10.03,289.9116
+2026-12-01,Banco Serfinanza,Amazonas,Colombia,Consumo,5.36,11,5.36,155.8144
+2026-12-01,Banco Serfinanza,Guainía,Colombia,Consumo,8.42,10,8.42,246.029
+2026-12-01,Banco Serfinanza,Guaviare,Colombia,Consumo,0.23,3,0.23,6.7615
+2026-12-01,Banco Serfinanza,Vichada,Colombia,Consumo,0.3,1,0.3,8.681
+2026-12-01,Banco Unión,Antioquia,Colombia,Consumo,1372.12,318,1372.12,39446.3362
+2026-12-01,Banco Unión,Antioquia,Colombia,Vivienda,606.38,3,606.38,10308.4101
+2026-12-01,Banco Unión,Atlántico,Colombia,Consumo,534.79,152,534.79,15406.5994
+2026-12-01,Banco Unión,Atlántico,Colombia,Vivienda,323.87,2,323.87,5667.814
+2026-12-01,Banco Unión,Bogotá D.C.,Colombia,Consumo,1582.29,270,1582.29,45525.0714
+2026-12-01,Banco Unión,Bogotá D.C.,Colombia,Vivienda,294.0,1,294.0,5292.0
+2026-12-01,Banco Unión,Bolívar,Colombia,Consumo,574.25,116,574.25,16529.5004
+2026-12-01,Banco Unión,Caldas,Colombia,Consumo,206.49,56,206.49,5910.4275
+2026-12-01,Banco Unión,Cauca,Colombia,Consumo,200.7,43,200.7,5792.3625
+2026-12-01,Banco Unión,Cesar,Colombia,Consumo,79.25,16,79.25,2292.9378
+2026-12-01,Banco Unión,Córdoba,Colombia,Consumo,1.48,1,1.48,43.0982
+2026-12-01,Banco Unión,Cundinamarca,Colombia,Consumo,277.57,83,277.57,8013.7003
+2026-12-01,Banco Unión,Chocó,Colombia,Consumo,0.35,1,0.35,9.3345
+2026-12-01,Banco Unión,Huila,Colombia,Consumo,107.45,24,107.45,3074.0666
+2026-12-01,Banco Unión,Magdalena,Colombia,Consumo,79.34,17,79.34,2305.2478
+2026-12-01,Banco Unión,Meta,Colombia,Consumo,110.6,43,110.6,3173.4807
+2026-12-01,Banco Unión,Meta,Colombia,Vivienda,84.0,1,84.0,1428.0
+2026-12-01,Banco Unión,Nariño,Colombia,Consumo,111.38,25,111.38,3216.5267
+2026-12-01,Banco Unión,Norte de Santander,Colombia,Consumo,178.61,36,178.61,5173.1255
+2026-12-01,Banco Unión,Norte de Santander,Colombia,Vivienda,147.7,1,147.7,2512.3156
+2026-12-01,Banco Unión,Quindío,Colombia,Consumo,174.57,57,174.57,5030.2075
+2026-12-01,Banco Unión,Risaralda,Colombia,Consumo,540.74,147,540.74,15551.3927
+2026-12-01,Banco Unión,Risaralda,Colombia,Vivienda,116.0,1,116.0,1973.16
+2026-12-01,Banco Unión,Santander,Colombia,Consumo,224.36,68,224.36,6482.2308
+2026-12-01,Banco Unión,Sucre,Colombia,Consumo,36.64,11,36.64,1058.4329
+2026-12-01,Banco Unión,Tolima,Colombia,Consumo,190.89,42,190.89,5501.9711
+2026-12-01,Banco Unión,Valle del Cauca,Colombia,Comercial ordinario,200.0,1,200.0,3928.0
+2026-12-01,Banco Unión,Valle del Cauca,Colombia,Consumo,9074.03,735,9074.03,213907.5217
+2026-12-01,Banco Unión,Valle del Cauca,Colombia,Vivienda,208.55,2,208.55,3545.4263
+2026-12-01,Banco W,Antioquia,Colombia,Comercial ordinario,60.79,1,60.79,1671.789
+2026-12-01,Banco W,Antioquia,Colombia,Consumo,14.68,67,14.68,419.0181
+2026-12-01,Banco W,Antioquia,Colombia,Crédito productivo,2209.55,201,2209.55,105888.5432
+2026-12-01,Banco W,Atlántico,Colombia,Consumo,15.39,50,15.39,438.5459
+2026-12-01,Banco W,Atlántico,Colombia,Crédito productivo,460.08,81,460.08,30347.0789
+2026-12-01,Banco W,Bogotá D.C.,Colombia,Consumo,49.33,152,49.33,1407.6554
+2026-12-01,Banco W,Bogotá D.C.,Colombia,Crédito productivo,3773.57,310,3773.57,172240.1644
+2026-12-01,Banco W,Bolívar,Colombia,Consumo,12.51,44,12.51,357.2926
+2026-12-01,Banco W,Bolívar,Colombia,Crédito productivo,461.54,67,461.54,29147.5398
+2026-12-01,Banco W,Boyacá,Colombia,Consumo,15.11,55,15.11,431.7194
+2026-12-01,Banco W,Boyacá,Colombia,Crédito productivo,1468.07,166,1468.07,78352.8255
+2026-12-01,Banco W,Caldas,Colombia,Consumo,27.34,105,27.34,780.8639
+2026-12-01,Banco W,Caldas,Colombia,Crédito productivo,1038.89,97,1038.89,47517.3838
+2026-12-01,Banco W,Caquetá,Colombia,Consumo,28.81,81,28.81,823.2297
+2026-12-01,Banco W,Caquetá,Colombia,Crédito productivo,1340.39,114,1340.39,61554.3349
+2026-12-01,Banco W,Cauca,Colombia,Consumo,27.86,106,27.86,796.4969
+2026-12-01,Banco W,Cauca,Colombia,Crédito productivo,2344.45,234,2344.45,107254.1957
+2026-12-01,Banco W,Cesar,Colombia,Consumo,10.03,35,10.03,287.1382
+2026-12-01,Banco W,Cesar,Colombia,Crédito productivo,739.03,103,739.03,42255.7663
+2026-12-01,Banco W,Córdoba,Colombia,Consumo,7.42,39,7.42,212.6195
+2026-12-01,Banco W,Córdoba,Colombia,Crédito productivo,808.98,130,808.98,50166.582
+2026-12-01,Banco W,Cundinamarca,Colombia,Consumo,38.12,170,38.12,1088.1103
+2026-12-01,Banco W,Cundinamarca,Colombia,Crédito productivo,2550.21,330,2550.21,139823.3098
+2026-12-01,Banco W,Chocó,Colombia,Consumo,1.33,3,1.33,38.2796
+2026-12-01,Banco W,Chocó,Colombia,Crédito productivo,549.77,59,549.77,28717.0204
+2026-12-01,Banco W,Huila,Colombia,Consumo,28.52,104,28.52,812.8061
+2026-12-01,Banco W,Huila,Colombia,Crédito productivo,1650.31,176,1650.31,72904.3867
+2026-12-01,Banco W,La Guajira,Colombia,Comercial ordinario,91.17,2,91.17,2461.543
+2026-12-01,Banco W,La Guajira,Colombia,Consumo,22.49,43,22.49,642.3105
+2026-12-01,Banco W,La Guajira,Colombia,Crédito productivo,865.68,96,865.68,47554.8906
+2026-12-01,Banco W,Magdalena,Colombia,Consumo,15.51,56,15.51,442.3315
+2026-12-01,Banco W,Magdalena,Colombia,Crédito productivo,608.31,91,608.31,36781.494
+2026-12-01,Banco W,Meta,Colombia,Comercial ordinario,220.0,1,220.0,5280.0
+2026-12-01,Banco W,Meta,Colombia,Consumo,21.36,75,21.36,609.8732
+2026-12-01,Banco W,Meta,Colombia,Crédito productivo,1455.13,189,1455.13,73161.6742
+2026-12-01,Banco W,Nariño,Colombia,Consumo,22.94,96,22.94,656.0378
+2026-12-01,Banco W,Nariño,Colombia,Crédito productivo,2226.8,312,2226.8,118782.4273
+2026-12-01,Banco W,Norte de Santander,Colombia,Comercial ordinario,200.0,1,200.0,4800.0
+2026-12-01,Banco W,Norte de Santander,Colombia,Consumo,9.08,41,9.08,259.4933
+2026-12-01,Banco W,Norte de Santander,Colombia,Crédito productivo,1195.81,163,1195.81,59065.9114
+2026-12-01,Banco W,Quindío,Colombia,Consumo,37.14,133,37.14,1060.1856
+2026-12-01,Banco W,Quindío,Colombia,Crédito productivo,1110.84,104,1110.84,52075.805
+2026-12-01,Banco W,Risaralda,Colombia,Consumo,37.3,128,37.3,1067.3019
+2026-12-01,Banco W,Risaralda,Colombia,Crédito productivo,1201.15,111,1201.15,56752.7399
+2026-12-01,Banco W,Santander,Colombia,Comercial ordinario,115.89,2,115.89,3266.4891
+2026-12-01,Banco W,Santander,Colombia,Consumo,4.96,21,4.96,142.2791
+2026-12-01,Banco W,Santander,Colombia,Crédito productivo,897.09,124,897.09,47487.6884
+2026-12-01,Banco W,Sucre,Colombia,Consumo,8.02,23,8.02,227.9739
+2026-12-01,Banco W,Sucre,Colombia,Crédito productivo,479.15,83,479.15,30508.6536
+2026-12-01,Banco W,Tolima,Colombia,Consumo,26.43,110,26.43,756.302
+2026-12-01,Banco W,Tolima,Colombia,Crédito productivo,1151.65,134,1151.65,63190.9886
+2026-12-01,Banco W,Valle del Cauca,Colombia,Comercial ordinario,243.23,2,243.23,6302.1475
+2026-12-01,Banco W,Valle del Cauca,Colombia,Consumo,361.74,1065,361.74,10319.2864
+2026-12-01,Banco W,Valle del Cauca,Colombia,Crédito productivo,15798.55,1480,15798.55,697152.4706
+2026-12-01,Banco W,Arauca,Colombia,Consumo,9.88,35,9.88,281.2384
+2026-12-01,Banco W,Arauca,Colombia,Crédito productivo,330.17,42,330.17,16723.0725
+2026-12-01,Banco W,Casanare,Colombia,Consumo,8.07,39,8.07,230.1018
+2026-12-01,Banco W,Casanare,Colombia,Crédito productivo,888.28,97,888.28,44692.1034
+2026-12-01,Banco W,Putumayo,Colombia,Consumo,9.1,38,9.1,260.5504
+2026-12-01,Banco W,Putumayo,Colombia,Crédito productivo,850.93,91,850.93,39911.6887
+2026-12-01,Banco W,Amazonas,Colombia,Consumo,9.38,33,9.38,267.9843
+2026-12-01,Banco W,Amazonas,Colombia,Crédito productivo,410.63,39,410.63,19324.6827
+2026-12-01,Banco W,Guaviare,Colombia,Consumo,4.88,13,4.88,139.4215
+2026-12-01,Banco W,Guaviare,Colombia,Crédito productivo,174.45,21,174.45,7635.3344
+2026-12-01,Banco de Bogotá,Antioquia,Colombia,Comercial ordinario,206235.76,2471,198450.2,3142322.0767
+2026-12-01,Banco de Bogotá,Antioquia,Colombia,Comercial preferencial o corporativo,80139.74,47,80139.74,1196713.5921
+2026-12-01,Banco de Bogotá,Antioquia,Colombia,Comercial tesoreria,57288.0,1,57288.0,761930.4
+2026-12-01,Banco de Bogotá,Antioquia,Colombia,Consumo,136631.54,16355,102481.15,2454987.7575
+2026-12-01,Banco de Bogotá,Antioquia,Colombia,Vivienda,22224.98,115,22224.98,331532.0716
+2026-12-01,Banco de Bogotá,Atlántico,Colombia,Comercial ordinario,48622.73,1005,46837.24,829887.1388
+2026-12-01,Banco de Bogotá,Atlántico,Colombia,Comercial preferencial o corporativo,26283.87,20,26283.87,380291.7527
+2026-12-01,Banco de Bogotá,Atlántico,Colombia,Consumo,50713.49,5309,38941.39,956157.2387
+2026-12-01,Banco de Bogotá,Atlántico,Colombia,Vivienda,13046.44,62,13046.44,172640.6785
+2026-12-01,Banco de Bogotá,Bogotá D.C.,Colombia,Comercial ordinario,1014513.02,6798,990913.61,17126501.6406
+2026-12-01,Banco de Bogotá,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,196946.89,129,196946.89,2771312.8556
+2026-12-01,Banco de Bogotá,Bogotá D.C.,Colombia,Comercial tesoreria,10000.0,1,10000.0,124600.0
+2026-12-01,Banco de Bogotá,Bogotá D.C.,Colombia,Consumo,413584.34,11291,275011.34,6506224.6584
+2026-12-01,Banco de Bogotá,Bogotá D.C.,Colombia,Vivienda,47221.08,132,47221.08,639936.9401
+2026-12-01,Banco de Bogotá,Bolívar,Colombia,Comercial ordinario,17625.95,412,16115.0,293680.8921
+2026-12-01,Banco de Bogotá,Bolívar,Colombia,Comercial preferencial o corporativo,1200.0,1,1200.0,18168.0
+2026-12-01,Banco de Bogotá,Bolívar,Colombia,Consumo,16179.36,2870,12777.45,313404.6753
+2026-12-01,Banco de Bogotá,Bolívar,Colombia,Vivienda,10545.53,37,10545.53,146429.9725
+2026-12-01,Banco de Bogotá,Boyacá,Colombia,Comercial ordinario,3650.95,344,3250.11,65668.8264
+2026-12-01,Banco de Bogotá,Boyacá,Colombia,Comercial preferencial o corporativo,2561.0,5,2561.0,36996.97
+2026-12-01,Banco de Bogotá,Boyacá,Colombia,Consumo,19576.99,4633,15505.12,381161.0
+2026-12-01,Banco de Bogotá,Boyacá,Colombia,Vivienda,1790.83,16,1790.83,26680.7566
+2026-12-01,Banco de Bogotá,Caldas,Colombia,Comercial ordinario,9113.12,269,8582.16,142424.2839
+2026-12-01,Banco de Bogotá,Caldas,Colombia,Comercial preferencial o corporativo,6218.0,8,6218.0,87486.38
+2026-12-01,Banco de Bogotá,Caldas,Colombia,Consumo,11467.08,2648,8447.06,196825.7909
+2026-12-01,Banco de Bogotá,Caldas,Colombia,Vivienda,371.0,1,371.0,6169.73
+2026-12-01,Banco de Bogotá,Caquetá,Colombia,Comercial ordinario,885.04,45,869.89,15762.2008
+2026-12-01,Banco de Bogotá,Caquetá,Colombia,Consumo,5214.37,1204,4446.16,110024.1204
+2026-12-01,Banco de Bogotá,Caquetá,Colombia,Vivienda,315.0,1,315.0,5367.6
+2026-12-01,Banco de Bogotá,Cauca,Colombia,Comercial ordinario,4519.62,125,4353.48,78214.4601
+2026-12-01,Banco de Bogotá,Cauca,Colombia,Consumo,9005.57,2134,7324.57,170081.852
+2026-12-01,Banco de Bogotá,Cauca,Colombia,Vivienda,1071.79,6,1071.79,16183.9079
+2026-12-01,Banco de Bogotá,Cesar,Colombia,Comercial ordinario,5912.54,310,5699.06,107284.5775
+2026-12-01,Banco de Bogotá,Cesar,Colombia,Consumo,10179.24,2622,8793.0,214876.0013
+2026-12-01,Banco de Bogotá,Cesar,Colombia,Vivienda,549.7,3,549.7,9724.14
+2026-12-01,Banco de Bogotá,Córdoba,Colombia,Comercial ordinario,6903.32,284,6649.89,111540.7924
+2026-12-01,Banco de Bogotá,Córdoba,Colombia,Comercial preferencial o corporativo,950.0,2,950.0,14722.0
+2026-12-01,Banco de Bogotá,Córdoba,Colombia,Consumo,15962.15,3478,13510.92,337672.5237
+2026-12-01,Banco de Bogotá,Córdoba,Colombia,Vivienda,1114.62,8,1114.62,14938.7511
+2026-12-01,Banco de Bogotá,Cundinamarca,Colombia,Comercial ordinario,21388.02,1429,19357.58,344536.4829
+2026-12-01,Banco de Bogotá,Cundinamarca,Colombia,Consumo,127971.24,17928,109724.7,2824159.1966
+2026-12-01,Banco de Bogotá,Cundinamarca,Colombia,Vivienda,16179.97,86,16179.97,225874.9908
+2026-12-01,Banco de Bogotá,Chocó,Colombia,Comercial ordinario,189.74,46,179.61,3947.9988
+2026-12-01,Banco de Bogotá,Chocó,Colombia,Consumo,3181.84,901,2787.02,63820.3384
+2026-12-01,Banco de Bogotá,Chocó,Colombia,Vivienda,266.0,1,266.0,4644.36
+2026-12-01,Banco de Bogotá,Huila,Colombia,Comercial ordinario,6753.34,204,6518.83,96566.0067
+2026-12-01,Banco de Bogotá,Huila,Colombia,Comercial preferencial o corporativo,1899.0,5,1899.0,27165.66
+2026-12-01,Banco de Bogotá,Huila,Colombia,Consumo,13717.43,2816,11577.24,277820.4606
+2026-12-01,Banco de Bogotá,Huila,Colombia,Vivienda,1479.87,10,1479.87,21849.715
+2026-12-01,Banco de Bogotá,La Guajira,Colombia,Comercial ordinario,287.54,86,257.91,7142.862
+2026-12-01,Banco de Bogotá,La Guajira,Colombia,Consumo,5454.81,1585,4638.31,120169.9877
+2026-12-01,Banco de Bogotá,Magdalena,Colombia,Comercial ordinario,94781.84,308,94608.86,1502378.1239
+2026-12-01,Banco de Bogotá,Magdalena,Colombia,Comercial preferencial o corporativo,125.0,1,125.0,2131.25
+2026-12-01,Banco de Bogotá,Magdalena,Colombia,Consumo,13037.21,2807,11244.55,285321.1668
+2026-12-01,Banco de Bogotá,Magdalena,Colombia,Vivienda,6150.47,22,6150.47,90056.1893
+2026-12-01,Banco de Bogotá,Meta,Colombia,Comercial ordinario,18980.6,496,18217.64,349914.2568
+2026-12-01,Banco de Bogotá,Meta,Colombia,Comercial preferencial o corporativo,3432.82,5,3432.82,53894.8463
+2026-12-01,Banco de Bogotá,Meta,Colombia,Consumo,25757.21,4672,21782.93,540237.0817
+2026-12-01,Banco de Bogotá,Meta,Colombia,Vivienda,2041.58,12,2041.58,28565.6637
+2026-12-01,Banco de Bogotá,Nariño,Colombia,Comercial ordinario,6103.67,186,6017.8,105138.0247
+2026-12-01,Banco de Bogotá,Nariño,Colombia,Comercial preferencial o corporativo,1150.0,3,1150.0,15516.5
+2026-12-01,Banco de Bogotá,Nariño,Colombia,Consumo,12234.64,2340,10410.88,253779.5049
+2026-12-01,Banco de Bogotá,Nariño,Colombia,Vivienda,2017.31,6,2017.31,24066.6225
+2026-12-01,Banco de Bogotá,Norte de Santander,Colombia,Comercial ordinario,8803.23,430,8422.69,154157.3638
+2026-12-01,Banco de Bogotá,Norte de Santander,Colombia,Comercial preferencial o corporativo,613.0,4,613.0,9270.22
+2026-12-01,Banco de Bogotá,Norte de Santander,Colombia,Consumo,22425.65,4583,18277.11,458124.4874
+2026-12-01,Banco de Bogotá,Norte de Santander,Colombia,Vivienda,1621.3,17,1621.3,24672.769
+2026-12-01,Banco de Bogotá,Quindío,Colombia,Comercial ordinario,6432.35,218,5991.3,109681.04
+2026-12-01,Banco de Bogotá,Quindío,Colombia,Comercial preferencial o corporativo,4350.0,3,4350.0,59252.0
+2026-12-01,Banco de Bogotá,Quindío,Colombia,Consumo,9395.71,2356,6515.48,154747.1888
+2026-12-01,Banco de Bogotá,Quindío,Colombia,Vivienda,1349.11,5,1349.11,21166.8186
+2026-12-01,Banco de Bogotá,Risaralda,Colombia,Comercial ordinario,19878.33,292,19013.93,288660.5928
+2026-12-01,Banco de Bogotá,Risaralda,Colombia,Comercial preferencial o corporativo,2725.0,7,2725.0,39930.95
+2026-12-01,Banco de Bogotá,Risaralda,Colombia,Consumo,23662.76,3456,18875.36,468300.9423
+2026-12-01,Banco de Bogotá,Risaralda,Colombia,Vivienda,1126.57,7,1126.57,18340.213
+2026-12-01,Banco de Bogotá,Santander,Colombia,Comercial ordinario,69052.37,1265,65402.14,1090371.3777
+2026-12-01,Banco de Bogotá,Santander,Colombia,Comercial preferencial o corporativo,11594.11,17,11594.11,167960.4296
+2026-12-01,Banco de Bogotá,Santander,Colombia,Consumo,64820.14,8806,47738.26,1148027.7589
+2026-12-01,Banco de Bogotá,Santander,Colombia,Vivienda,4672.67,29,4672.67,69173.747
+2026-12-01,Banco de Bogotá,Sucre,Colombia,Comercial ordinario,3943.98,143,3831.14,57672.826
+2026-12-01,Banco de Bogotá,Sucre,Colombia,Comercial preferencial o corporativo,1800.0,1,1800.0,26262.0
+2026-12-01,Banco de Bogotá,Sucre,Colombia,Consumo,3873.72,1469,3202.61,80150.5415
+2026-12-01,Banco de Bogotá,Sucre,Colombia,Vivienda,90.19,2,90.19,1460.827
+2026-12-01,Banco de Bogotá,Tolima,Colombia,Comercial ordinario,3870.43,326,3287.1,73292.4231
+2026-12-01,Banco de Bogotá,Tolima,Colombia,Comercial preferencial o corporativo,7000.0,1,7000.0,94290.0
+2026-12-01,Banco de Bogotá,Tolima,Colombia,Consumo,24138.87,4785,20563.34,518286.6074
+2026-12-01,Banco de Bogotá,Tolima,Colombia,Vivienda,2250.41,18,2250.41,33560.4446
+2026-12-01,Banco de Bogotá,Valle del Cauca,Colombia,Comercial ordinario,215714.71,2053,209309.94,3204971.6383
+2026-12-01,Banco de Bogotá,Valle del Cauca,Colombia,Comercial preferencial o corporativo,62015.38,36,62015.38,888709.6792
+2026-12-01,Banco de Bogotá,Valle del Cauca,Colombia,Consumo,130585.35,14301,96756.83,2375174.502
+2026-12-01,Banco de Bogotá,Valle del Cauca,Colombia,Vivienda,16932.94,84,16932.94,217241.2134
+2026-12-01,Banco de Bogotá,Arauca,Colombia,Comercial ordinario,1082.34,98,1035.76,20553.2534
+2026-12-01,Banco de Bogotá,Arauca,Colombia,Consumo,1393.6,575,1111.53,30482.8105
+2026-12-01,Banco de Bogotá,Casanare,Colombia,Comercial ordinario,9050.13,240,8665.43,147033.8633
+2026-12-01,Banco de Bogotá,Casanare,Colombia,Comercial preferencial o corporativo,750.0,1,750.0,13155.0
+2026-12-01,Banco de Bogotá,Casanare,Colombia,Consumo,9534.84,1983,8312.58,211967.0436
+2026-12-01,Banco de Bogotá,Putumayo,Colombia,Comercial ordinario,112.08,17,109.85,2976.6995
+2026-12-01,Banco de Bogotá,Putumayo,Colombia,Comercial preferencial o corporativo,750.0,1,750.0,11842.5
+2026-12-01,Banco de Bogotá,Putumayo,Colombia,Consumo,1295.19,360,1168.07,28296.6151
+2026-12-01,Banco de Bogotá,San Andrés,Colombia,Comercial ordinario,166.3,65,101.59,2960.8141
+2026-12-01,Banco de Bogotá,San Andrés,Colombia,Consumo,2750.7,833,2066.45,53508.5955
+2026-12-01,Banco de Bogotá,Amazonas,Colombia,Comercial ordinario,73.19,27,17.42,506.7665
+2026-12-01,Banco de Bogotá,Amazonas,Colombia,Consumo,1713.03,419,1229.47,31782.5615
+2026-12-01,Banco de Bogotá,Amazonas,Colombia,Vivienda,215.37,1,215.37,3256.3944
+2026-12-01,Banco de Bogotá,Guainía,Colombia,Consumo,11.96,13,6.89,201.0906
+2026-12-01,Banco de Bogotá,Guaviare,Colombia,Comercial ordinario,15.7,5,15.21,440.7865
+2026-12-01,Banco de Bogotá,Guaviare,Colombia,Consumo,133.44,139,100.58,2808.6796
+2026-12-01,Banco de Bogotá,Vaupés,Colombia,Consumo,8.34,19,6.4,185.798
+2026-12-01,Banco de Bogotá,Vichada,Colombia,Comercial ordinario,38.36,10,37.65,1077.4629
+2026-12-01,Banco de Bogotá,Vichada,Colombia,Consumo,989.4,155,951.88,23097.9721
+2026-12-01,Banco de Occidente,Antioquia,Colombia,Comercial ordinario,167471.33,557,167471.33,2920642.657
+2026-12-01,Banco de Occidente,Antioquia,Colombia,Comercial preferencial o corporativo,29156.76,4,29156.76,462189.7134
+2026-12-01,Banco de Occidente,Antioquia,Colombia,Comercial tesoreria,98.72,1,98.72,2874.6035
+2026-12-01,Banco de Occidente,Antioquia,Colombia,Consumo,53982.87,1374,53982.87,1272384.4399
+2026-12-01,Banco de Occidente,Antioquia,Colombia,Vivienda,9106.14,19,9106.14,140728.6143
+2026-12-01,Banco de Occidente,Atlántico,Colombia,Comercial ordinario,63064.59,247,63064.59,1094135.9808
+2026-12-01,Banco de Occidente,Atlántico,Colombia,Comercial preferencial o corporativo,10756.0,2,10756.0,143569.0
+2026-12-01,Banco de Occidente,Atlántico,Colombia,Consumo,26341.86,523,26341.86,599321.9211
+2026-12-01,Banco de Occidente,Atlántico,Colombia,Crédito productivo,100.0,1,100.0,2265.0
+2026-12-01,Banco de Occidente,Atlántico,Colombia,Vivienda,3997.38,13,3997.38,54956.6684
+2026-12-01,Banco de Occidente,Bogotá D.C.,Colombia,Comercial ordinario,1020441.4,937,1020441.4,23912035.4963
+2026-12-01,Banco de Occidente,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,89852.5,12,89852.5,1375501.9417
+2026-12-01,Banco de Occidente,Bogotá D.C.,Colombia,Comercial tesoreria,3347.32,2,3347.32,51040.9918
+2026-12-01,Banco de Occidente,Bogotá D.C.,Colombia,Consumo,167224.35,655,167224.35,3948855.2461
+2026-12-01,Banco de Occidente,Bogotá D.C.,Colombia,Crédito productivo,961.45,8,961.45,20316.975
+2026-12-01,Banco de Occidente,Bogotá D.C.,Colombia,Vivienda,25803.46,45,25803.46,340102.3428
+2026-12-01,Banco de Occidente,Bolívar,Colombia,Comercial ordinario,7205.73,99,7205.73,142606.0057
+2026-12-01,Banco de Occidente,Bolívar,Colombia,Consumo,9783.83,261,9783.83,225548.1215
+2026-12-01,Banco de Occidente,Bolívar,Colombia,Crédito productivo,85.0,1,85.0,1846.2
+2026-12-01,Banco de Occidente,Boyacá,Colombia,Comercial ordinario,3214.47,65,3214.47,75334.7898
+2026-12-01,Banco de Occidente,Boyacá,Colombia,Consumo,4266.9,267,4266.9,93386.3974
+2026-12-01,Banco de Occidente,Caldas,Colombia,Comercial ordinario,12391.74,48,12391.74,191511.8777
+2026-12-01,Banco de Occidente,Caldas,Colombia,Consumo,3816.96,188,3816.96,85262.6699
+2026-12-01,Banco de Occidente,Caquetá,Colombia,Comercial ordinario,8505.91,22,8505.91,135258.2701
+2026-12-01,Banco de Occidente,Caquetá,Colombia,Consumo,1842.43,95,1842.43,41131.5429
+2026-12-01,Banco de Occidente,Cauca,Colombia,Comercial ordinario,477.68,12,477.68,13579.0634
+2026-12-01,Banco de Occidente,Cauca,Colombia,Consumo,3797.05,210,3797.05,83143.7214
+2026-12-01,Banco de Occidente,Cesar,Colombia,Comercial ordinario,375.06,22,375.06,10824.0065
+2026-12-01,Banco de Occidente,Cesar,Colombia,Consumo,3829.72,135,3829.72,81437.4384
+2026-12-01,Banco de Occidente,Cesar,Colombia,Crédito productivo,70.0,1,70.0,1483.3
+2026-12-01,Banco de Occidente,Córdoba,Colombia,Comercial ordinario,3782.33,21,3782.33,59922.8474
+2026-12-01,Banco de Occidente,Córdoba,Colombia,Consumo,3798.56,183,3798.56,83815.1698
+2026-12-01,Banco de Occidente,Cundinamarca,Colombia,Comercial ordinario,3086.1,138,3086.1,87460.5696
+2026-12-01,Banco de Occidente,Cundinamarca,Colombia,Consumo,13129.44,880,13129.44,321374.647
+2026-12-01,Banco de Occidente,Chocó,Colombia,Consumo,8.77,12,8.77,251.9851
+2026-12-01,Banco de Occidente,Huila,Colombia,Comercial ordinario,11883.1,80,11883.1,259612.3501
+2026-12-01,Banco de Occidente,Huila,Colombia,Consumo,5290.69,222,5290.69,116665.1661
+2026-12-01,Banco de Occidente,La Guajira,Colombia,Comercial ordinario,10.63,8,10.63,309.1177
+2026-12-01,Banco de Occidente,La Guajira,Colombia,Consumo,1340.08,77,1340.08,28920.4047
+2026-12-01,Banco de Occidente,Magdalena,Colombia,Comercial ordinario,6866.16,24,6866.16,105394.2503
+2026-12-01,Banco de Occidente,Magdalena,Colombia,Consumo,4355.2,149,4355.2,98950.1087
+2026-12-01,Banco de Occidente,Meta,Colombia,Comercial ordinario,40937.5,66,40937.5,610411.0546
+2026-12-01,Banco de Occidente,Meta,Colombia,Comercial preferencial o corporativo,2998.96,2,2998.96,45991.0414
+2026-12-01,Banco de Occidente,Meta,Colombia,Consumo,9113.13,250,9113.13,197739.5853
+2026-12-01,Banco de Occidente,Nariño,Colombia,Comercial ordinario,15052.37,53,15052.37,237443.801
+2026-12-01,Banco de Occidente,Nariño,Colombia,Comercial preferencial o corporativo,12000.0,2,12000.0,175860.0
+2026-12-01,Banco de Occidente,Nariño,Colombia,Consumo,5181.93,208,5181.93,111184.7734
+2026-12-01,Banco de Occidente,Norte de Santander,Colombia,Comercial ordinario,12336.55,79,12336.55,213037.0407
+2026-12-01,Banco de Occidente,Norte de Santander,Colombia,Comercial tesoreria,32.5,1,32.5,946.2637
+2026-12-01,Banco de Occidente,Norte de Santander,Colombia,Consumo,3867.33,197,3867.33,83287.6237
+2026-12-01,Banco de Occidente,Quindío,Colombia,Comercial ordinario,1247.72,15,1247.72,26596.5774
+2026-12-01,Banco de Occidente,Quindío,Colombia,Consumo,3594.28,182,3594.28,79351.3847
+2026-12-01,Banco de Occidente,Risaralda,Colombia,Comercial ordinario,49142.07,103,49142.07,762879.8686
+2026-12-01,Banco de Occidente,Risaralda,Colombia,Consumo,7533.37,270,7533.37,178201.802
+2026-12-01,Banco de Occidente,Risaralda,Colombia,Vivienda,2346.53,7,2346.53,35402.2634
+2026-12-01,Banco de Occidente,Santander,Colombia,Comercial ordinario,47538.67,200,47538.67,862702.6016
+2026-12-01,Banco de Occidente,Santander,Colombia,Comercial preferencial o corporativo,1360.0,2,1360.0,20097.6
+2026-12-01,Banco de Occidente,Santander,Colombia,Consumo,18089.72,590,18089.72,429771.6259
+2026-12-01,Banco de Occidente,Santander,Colombia,Crédito productivo,70.0,1,70.0,1425.9
+2026-12-01,Banco de Occidente,Santander,Colombia,Vivienda,781.02,3,781.02,12992.0094
+2026-12-01,Banco de Occidente,Sucre,Colombia,Comercial ordinario,152.19,15,152.19,4256.8203
+2026-12-01,Banco de Occidente,Sucre,Colombia,Consumo,2681.15,134,2681.15,56855.8634
+2026-12-01,Banco de Occidente,Tolima,Colombia,Comercial ordinario,28775.51,77,28775.51,460139.4891
+2026-12-01,Banco de Occidente,Tolima,Colombia,Comercial preferencial o corporativo,2000.0,1,2000.0,26520.0
+2026-12-01,Banco de Occidente,Tolima,Colombia,Consumo,7342.85,235,7342.85,159195.3354
+2026-12-01,Banco de Occidente,Tolima,Colombia,Vivienda,2183.16,7,2183.16,30787.5195
+2026-12-01,Banco de Occidente,Valle del Cauca,Colombia,Comercial ordinario,230752.84,642,230752.84,5116782.9171
+2026-12-01,Banco de Occidente,Valle del Cauca,Colombia,Comercial preferencial o corporativo,17129.0,4,17129.0,254916.79
+2026-12-01,Banco de Occidente,Valle del Cauca,Colombia,Comercial tesoreria,160.0,1,160.0,3123.2
+2026-12-01,Banco de Occidente,Valle del Cauca,Colombia,Consumo,60270.5,1215,60270.5,1430801.8564
+2026-12-01,Banco de Occidente,Valle del Cauca,Colombia,Crédito productivo,670.62,7,670.62,14503.0284
+2026-12-01,Banco de Occidente,Valle del Cauca,Colombia,Vivienda,6743.8,17,6743.8,87797.7228
+2026-12-01,Banco de Occidente,Arauca,Colombia,Consumo,20.71,10,20.71,602.7964
+2026-12-01,Banco de Occidente,Casanare,Colombia,Comercial ordinario,3278.47,46,3278.47,62202.4012
+2026-12-01,Banco de Occidente,Casanare,Colombia,Consumo,1568.05,81,1568.05,35605.9261
+2026-12-01,Banco de Occidente,Putumayo,Colombia,Consumo,1.93,7,1.93,56.0638
+2026-12-01,Banco de Occidente,San Andrés,Colombia,Comercial ordinario,507.06,26,507.06,13642.6192
+2026-12-01,Banco de Occidente,San Andrés,Colombia,Consumo,1439.97,83,1439.97,37160.533
+2026-12-01,Banco de Occidente,Amazonas,Colombia,Consumo,29.39,14,29.39,847.4299
+2026-12-01,Banco de Occidente,Guainía,Colombia,Consumo,0.06,2,0.06,1.6784
+2026-12-01,Banco de Occidente,Guaviare,Colombia,Consumo,0.4,1,0.4,11.5902
+2026-12-01,Bancolombia,Antioquia,Colombia,Comercial especial,2935.45,58,2935.45,46405.1412
+2026-12-01,Bancolombia,Antioquia,Colombia,Comercial ordinario,2515230.94,27001,2268279.9,36076855.559
+2026-12-01,Bancolombia,Antioquia,Colombia,Comercial preferencial o corporativo,280235.63,99,280235.63,3811262.0361
+2026-12-01,Bancolombia,Antioquia,Colombia,Consumo,865038.03,65237,738237.63,13319313.059
+2026-12-01,Bancolombia,Antioquia,Colombia,Crédito productivo,10176.84,519,10176.84,380385.3799
+2026-12-01,Bancolombia,Antioquia,Colombia,Vivienda,80600.25,307,80600.25,1150818.8148
+2026-12-01,Bancolombia,Atlántico,Colombia,Comercial especial,282.98,8,282.98,4697.1291
+2026-12-01,Bancolombia,Atlántico,Colombia,Comercial ordinario,224401.25,6961,206269.99,3609745.0319
+2026-12-01,Bancolombia,Atlántico,Colombia,Comercial preferencial o corporativo,5508.85,14,5508.85,78958.3493
+2026-12-01,Bancolombia,Atlántico,Colombia,Consumo,132960.42,13498,112489.08,2327449.2384
+2026-12-01,Bancolombia,Atlántico,Colombia,Crédito productivo,1876.34,90,1876.34,70780.7824
+2026-12-01,Bancolombia,Atlántico,Colombia,Vivienda,18211.85,81,18211.85,233165.3141
+2026-12-01,Bancolombia,Bogotá D.C.,Colombia,Comercial especial,5406.32,71,5406.32,81906.3199
+2026-12-01,Bancolombia,Bogotá D.C.,Colombia,Comercial ordinario,1669710.7,23630,1520341.87,23712903.7344
+2026-12-01,Bancolombia,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,521748.83,131,521748.83,7577188.8514
+2026-12-01,Bancolombia,Bogotá D.C.,Colombia,Consumo,623317.67,21257,568866.28,9241034.3661
+2026-12-01,Bancolombia,Bogotá D.C.,Colombia,Crédito productivo,5666.08,280,5666.08,213560.6635
+2026-12-01,Bancolombia,Bogotá D.C.,Colombia,Vivienda,56574.32,156,56574.32,801326.565
+2026-12-01,Bancolombia,Bolívar,Colombia,Comercial especial,40.0,1,40.0,1170.0
+2026-12-01,Bancolombia,Bolívar,Colombia,Comercial ordinario,60078.65,3627,55083.5,1180137.6371
+2026-12-01,Bancolombia,Bolívar,Colombia,Comercial preferencial o corporativo,716.97,4,716.97,10634.7642
+2026-12-01,Bancolombia,Bolívar,Colombia,Consumo,66949.46,8703,57889.71,1220948.273
+2026-12-01,Bancolombia,Bolívar,Colombia,Crédito productivo,1291.78,68,1291.78,51599.0022
+2026-12-01,Bancolombia,Bolívar,Colombia,Vivienda,11825.48,45,11825.48,158683.0562
+2026-12-01,Bancolombia,Boyacá,Colombia,Comercial ordinario,20682.89,869,18575.58,358128.1456
+2026-12-01,Bancolombia,Boyacá,Colombia,Consumo,24188.97,7907,18920.3,448500.4789
+2026-12-01,Bancolombia,Boyacá,Colombia,Crédito productivo,526.87,33,526.87,21813.2427
+2026-12-01,Bancolombia,Boyacá,Colombia,Vivienda,2859.5,20,2859.5,41715.0656
+2026-12-01,Bancolombia,Caldas,Colombia,Comercial especial,111.02,7,111.02,1908.749
+2026-12-01,Bancolombia,Caldas,Colombia,Comercial ordinario,62543.56,1692,57561.97,1087265.5766
+2026-12-01,Bancolombia,Caldas,Colombia,Comercial preferencial o corporativo,665.0,3,665.0,10867.5
+2026-12-01,Bancolombia,Caldas,Colombia,Consumo,43899.05,7644,33708.99,653309.2126
+2026-12-01,Bancolombia,Caldas,Colombia,Crédito productivo,592.5,33,592.5,21564.983
+2026-12-01,Bancolombia,Caldas,Colombia,Vivienda,10837.83,45,10837.83,158987.7544
+2026-12-01,Bancolombia,Caquetá,Colombia,Comercial ordinario,31617.49,197,31529.13,482089.0097
+2026-12-01,Bancolombia,Caquetá,Colombia,Consumo,7989.55,2293,6925.03,179280.4314
+2026-12-01,Bancolombia,Caquetá,Colombia,Crédito productivo,530.18,31,530.18,20966.0038
+2026-12-01,Bancolombia,Caquetá,Colombia,Vivienda,805.31,4,805.31,9069.0056
+2026-12-01,Bancolombia,Cauca,Colombia,Comercial ordinario,13254.4,432,12690.71,208793.6645
+2026-12-01,Bancolombia,Cauca,Colombia,Consumo,15761.37,4419,12815.1,289907.5222
+2026-12-01,Bancolombia,Cauca,Colombia,Crédito productivo,511.68,24,511.68,19747.2307
+2026-12-01,Bancolombia,Cauca,Colombia,Vivienda,1553.3,10,1553.3,18536.1804
+2026-12-01,Bancolombia,Cesar,Colombia,Comercial ordinario,12331.58,850,11313.99,268927.6811
+2026-12-01,Bancolombia,Cesar,Colombia,Consumo,24958.35,6336,21023.64,520220.619
+2026-12-01,Bancolombia,Cesar,Colombia,Crédito productivo,1136.8,57,1136.8,43644.653
+2026-12-01,Bancolombia,Cesar,Colombia,Vivienda,2534.96,21,2534.96,29703.4394
+2026-12-01,Bancolombia,Córdoba,Colombia,Comercial ordinario,38755.64,1346,37035.81,675598.1444
+2026-12-01,Bancolombia,Córdoba,Colombia,Consumo,35523.6,8204,28879.74,694747.2343
+2026-12-01,Bancolombia,Córdoba,Colombia,Crédito productivo,931.93,54,931.93,37686.3536
+2026-12-01,Bancolombia,Córdoba,Colombia,Vivienda,1245.74,7,1245.74,19415.497
+2026-12-01,Bancolombia,Cundinamarca,Colombia,Comercial especial,6.76,2,6.76,109.1111
+2026-12-01,Bancolombia,Cundinamarca,Colombia,Comercial ordinario,144467.72,5610,122528.97,2293365.6427
+2026-12-01,Bancolombia,Cundinamarca,Colombia,Comercial preferencial o corporativo,141.17,6,141.17,2309.0668
+2026-12-01,Bancolombia,Cundinamarca,Colombia,Consumo,90290.13,22118,70246.64,1550781.2327
+2026-12-01,Bancolombia,Cundinamarca,Colombia,Crédito productivo,1601.71,94,1601.71,65245.1882
+2026-12-01,Bancolombia,Cundinamarca,Colombia,Vivienda,18383.54,92,18383.54,266500.4236
+2026-12-01,Bancolombia,Chocó,Colombia,Comercial ordinario,3335.31,148,3050.48,51938.2195
+2026-12-01,Bancolombia,Chocó,Colombia,Consumo,4985.83,1355,4493.71,107403.7991
+2026-12-01,Bancolombia,Chocó,Colombia,Crédito productivo,422.9,26,422.9,15790.45
+2026-12-01,Bancolombia,Huila,Colombia,Comercial ordinario,36794.97,1064,35096.7,656552.7783
+2026-12-01,Bancolombia,Huila,Colombia,Comercial preferencial o corporativo,2088.88,13,2088.88,33630.5426
+2026-12-01,Bancolombia,Huila,Colombia,Consumo,30874.44,7038,24994.52,589718.5387
+2026-12-01,Bancolombia,Huila,Colombia,Crédito productivo,1158.72,69,1158.72,49282.6517
+2026-12-01,Bancolombia,Huila,Colombia,Vivienda,5677.48,35,5677.48,79269.6338
+2026-12-01,Bancolombia,La Guajira,Colombia,Comercial ordinario,7055.63,226,6854.53,135018.9201
+2026-12-01,Bancolombia,La Guajira,Colombia,Consumo,9398.52,3296,8055.45,207982.7903
+2026-12-01,Bancolombia,La Guajira,Colombia,Crédito productivo,592.9,27,592.9,24074.278
+2026-12-01,Bancolombia,La Guajira,Colombia,Vivienda,314.06,2,314.06,3082.3574
+2026-12-01,Bancolombia,Magdalena,Colombia,Comercial ordinario,32304.77,1204,30813.55,511241.8123
+2026-12-01,Bancolombia,Magdalena,Colombia,Comercial preferencial o corporativo,841.97,7,841.97,16080.2393
+2026-12-01,Bancolombia,Magdalena,Colombia,Consumo,26370.21,6146,21665.83,497931.1303
+2026-12-01,Bancolombia,Magdalena,Colombia,Crédito productivo,834.0,58,834.0,36683.1911
+2026-12-01,Bancolombia,Magdalena,Colombia,Vivienda,3292.38,18,3292.38,49747.9646
+2026-12-01,Bancolombia,Meta,Colombia,Comercial ordinario,33121.49,883,31120.68,583893.1043
+2026-12-01,Bancolombia,Meta,Colombia,Consumo,34172.16,7583,29815.67,708462.8885
+2026-12-01,Bancolombia,Meta,Colombia,Crédito productivo,1641.27,99,1641.27,64451.9266
+2026-12-01,Bancolombia,Meta,Colombia,Vivienda,4166.02,22,4166.02,60987.5798
+2026-12-01,Bancolombia,Nariño,Colombia,Comercial ordinario,19354.22,736,18566.38,370130.8812
+2026-12-01,Bancolombia,Nariño,Colombia,Consumo,20609.66,5154,16122.26,367687.9638
+2026-12-01,Bancolombia,Nariño,Colombia,Crédito productivo,350.4,22,350.4,16527.484
+2026-12-01,Bancolombia,Nariño,Colombia,Vivienda,681.42,4,681.42,8406.9231
+2026-12-01,Bancolombia,Norte de Santander,Colombia,Comercial ordinario,29515.13,1597,27543.55,596530.2634
+2026-12-01,Bancolombia,Norte de Santander,Colombia,Consumo,41237.19,11007,34322.11,821052.3134
+2026-12-01,Bancolombia,Norte de Santander,Colombia,Crédito productivo,2916.87,159,2916.87,114536.6509
+2026-12-01,Bancolombia,Norte de Santander,Colombia,Vivienda,2150.01,15,2150.01,32545.7899
+2026-12-01,Bancolombia,Quindío,Colombia,Comercial especial,39.46,1,39.46,529.1392
+2026-12-01,Bancolombia,Quindío,Colombia,Comercial ordinario,25350.31,831,23329.71,409744.5403
+2026-12-01,Bancolombia,Quindío,Colombia,Comercial preferencial o corporativo,48.16,3,48.16,772.9549
+2026-12-01,Bancolombia,Quindío,Colombia,Consumo,20814.15,5224,15745.83,321603.6058
+2026-12-01,Bancolombia,Quindío,Colombia,Crédito productivo,310.2,18,310.2,8943.898
+2026-12-01,Bancolombia,Quindío,Colombia,Vivienda,5833.67,30,5833.67,87428.3856
+2026-12-01,Bancolombia,Risaralda,Colombia,Comercial ordinario,56381.77,2163,53534.13,1005201.3073
+2026-12-01,Bancolombia,Risaralda,Colombia,Comercial preferencial o corporativo,2622.76,10,2622.76,33656.1291
+2026-12-01,Bancolombia,Risaralda,Colombia,Consumo,56063.68,8121,42476.33,772286.8146
+2026-12-01,Bancolombia,Risaralda,Colombia,Crédito productivo,849.14,29,849.14,16963.985
+2026-12-01,Bancolombia,Risaralda,Colombia,Vivienda,7327.4,40,7327.4,110970.0317
+2026-12-01,Bancolombia,Santander,Colombia,Comercial ordinario,94422.23,4246,86984.34,1659296.95
+2026-12-01,Bancolombia,Santander,Colombia,Comercial preferencial o corporativo,2897.66,4,2897.66,51816.3666
+2026-12-01,Bancolombia,Santander,Colombia,Consumo,93983.09,17939,75269.83,1619330.2356
+2026-12-01,Bancolombia,Santander,Colombia,Crédito productivo,2518.31,130,2518.31,95939.0537
+2026-12-01,Bancolombia,Santander,Colombia,Vivienda,6738.56,40,6738.56,100288.0721
+2026-12-01,Bancolombia,Sucre,Colombia,Comercial ordinario,11534.18,480,10990.36,222759.7172
+2026-12-01,Bancolombia,Sucre,Colombia,Consumo,12638.72,4049,10775.65,265009.5948
+2026-12-01,Bancolombia,Sucre,Colombia,Crédito productivo,524.49,26,524.49,19338.0756
+2026-12-01,Bancolombia,Sucre,Colombia,Vivienda,633.34,5,633.34,6156.9943
+2026-12-01,Bancolombia,Tolima,Colombia,Comercial especial,19.47,3,19.47,314.185
+2026-12-01,Bancolombia,Tolima,Colombia,Comercial ordinario,29177.96,1468,26930.98,486852.6187
+2026-12-01,Bancolombia,Tolima,Colombia,Comercial preferencial o corporativo,700.0,2,700.0,13422.0
+2026-12-01,Bancolombia,Tolima,Colombia,Consumo,38078.38,9071,31616.02,717978.9067
+2026-12-01,Bancolombia,Tolima,Colombia,Crédito productivo,898.49,49,898.49,35120.1948
+2026-12-01,Bancolombia,Tolima,Colombia,Vivienda,9961.4,54,9961.4,140107.2799
+2026-12-01,Bancolombia,Valle del Cauca,Colombia,Comercial especial,1021.68,32,1021.68,15940.3444
+2026-12-01,Bancolombia,Valle del Cauca,Colombia,Comercial ordinario,533136.48,9497,515077.5,9092279.6849
+2026-12-01,Bancolombia,Valle del Cauca,Colombia,Comercial preferencial o corporativo,69462.4,52,69462.4,1090732.5322
+2026-12-01,Bancolombia,Valle del Cauca,Colombia,Consumo,204461.76,25757,173866.1,3195459.6026
+2026-12-01,Bancolombia,Valle del Cauca,Colombia,Crédito productivo,3797.79,179,3797.79,127846.8515
+2026-12-01,Bancolombia,Valle del Cauca,Colombia,Vivienda,36447.7,143,36447.7,517647.2177
+2026-12-01,Bancolombia,Arauca,Colombia,Comercial ordinario,5026.56,118,4983.09,91884.1701
+2026-12-01,Bancolombia,Arauca,Colombia,Consumo,2252.75,1003,1975.5,52964.8008
+2026-12-01,Bancolombia,Arauca,Colombia,Crédito productivo,65.0,5,65.0,2841.056
+2026-12-01,Bancolombia,Casanare,Colombia,Comercial ordinario,18728.36,514,18324.96,353683.5794
+2026-12-01,Bancolombia,Casanare,Colombia,Consumo,14282.74,3764,12375.07,313272.4066
+2026-12-01,Bancolombia,Casanare,Colombia,Crédito productivo,437.38,32,437.38,18115.6065
+2026-12-01,Bancolombia,Casanare,Colombia,Vivienda,216.24,3,216.24,3393.7818
+2026-12-01,Bancolombia,Putumayo,Colombia,Comercial ordinario,2698.24,118,2641.61,60977.2219
+2026-12-01,Bancolombia,Putumayo,Colombia,Consumo,4259.68,1427,3763.51,97255.3653
+2026-12-01,Bancolombia,Putumayo,Colombia,Crédito productivo,431.11,16,431.11,14024.7038
+2026-12-01,Bancolombia,San Andrés,Colombia,Comercial ordinario,3742.73,462,2924.81,75301.3552
+2026-12-01,Bancolombia,San Andrés,Colombia,Consumo,6248.71,1595,4855.32,121008.8816
+2026-12-01,Bancolombia,San Andrés,Colombia,Crédito productivo,111.0,8,111.0,5350.637
+2026-12-01,Bancolombia,Amazonas,Colombia,Comercial ordinario,166.8,28,116.59,3303.9725
+2026-12-01,Bancolombia,Amazonas,Colombia,Consumo,913.66,407,804.19,20266.6786
+2026-12-01,Bancolombia,Amazonas,Colombia,Crédito productivo,28.8,4,28.8,1659.162
+2026-12-01,Bancolombia,Guainía,Colombia,Comercial ordinario,260.36,6,257.68,4490.776
+2026-12-01,Bancolombia,Guainía,Colombia,Consumo,778.29,320,684.6,18309.1869
+2026-12-01,Bancolombia,Guainía,Colombia,Crédito productivo,80.9,5,80.9,3230.711
+2026-12-01,Bancolombia,Guaviare,Colombia,Comercial ordinario,519.74,34,507.71,11365.4057
+2026-12-01,Bancolombia,Guaviare,Colombia,Consumo,2064.44,668,1905.96,49916.1822
+2026-12-01,Bancolombia,Guaviare,Colombia,Crédito productivo,111.5,7,111.5,4065.108
+2026-12-01,Bancolombia,Guaviare,Colombia,Vivienda,397.46,2,397.46,2956.587
+2026-12-01,Bancolombia,Vaupés,Colombia,Comercial ordinario,9.6,5,8.4,244.2396
+2026-12-01,Bancolombia,Vaupés,Colombia,Consumo,94.18,95,68.88,1982.2551
+2026-12-01,Bancolombia,Vaupés,Colombia,Crédito productivo,8.9,1,8.9,552.512
+2026-12-01,Bancolombia,Vichada,Colombia,Comercial ordinario,392.65,15,383.5,9150.8147
+2026-12-01,Bancolombia,Vichada,Colombia,Consumo,787.67,335,637.68,16834.5938
+2026-12-01,Bancolombia,Vichada,Colombia,Crédito productivo,84.6,4,84.6,2973.884
+2026-12-01,Bancoomeva,Antioquia,Colombia,Comercial ordinario,3986.62,13,3986.62,75156.2692
+2026-12-01,Bancoomeva,Antioquia,Colombia,Consumo,2606.39,170,2606.39,61322.1544
+2026-12-01,Bancoomeva,Antioquia,Colombia,Vivienda,898.5,4,898.5,14338.35
+2026-12-01,Bancoomeva,Atlántico,Colombia,Comercial ordinario,3215.75,3,3215.75,53415.7764
+2026-12-01,Bancoomeva,Atlántico,Colombia,Consumo,1736.45,65,1736.45,42750.9128
+2026-12-01,Bancoomeva,Bogotá D.C.,Colombia,Comercial ordinario,40101.98,305,40101.98,761815.4634
+2026-12-01,Bancoomeva,Bogotá D.C.,Colombia,Consumo,19004.72,2644,19004.72,471592.9824
+2026-12-01,Bancoomeva,Bogotá D.C.,Colombia,Vivienda,739.2,4,739.2,10930.224
+2026-12-01,Bancoomeva,Bolívar,Colombia,Comercial ordinario,0.01,1,0.01,0.1705
+2026-12-01,Bancoomeva,Bolívar,Colombia,Consumo,271.31,26,271.31,6465.592
+2026-12-01,Bancoomeva,Bolívar,Colombia,Vivienda,100.0,1,100.0,1553.0
+2026-12-01,Bancoomeva,Boyacá,Colombia,Comercial ordinario,39.0,3,39.0,830.65
+2026-12-01,Bancoomeva,Boyacá,Colombia,Consumo,639.49,56,639.49,16155.0992
+2026-12-01,Bancoomeva,Caldas,Colombia,Comercial ordinario,1150.0,2,1150.0,24484.5
+2026-12-01,Bancoomeva,Caldas,Colombia,Consumo,197.78,25,197.78,4556.06
+2026-12-01,Bancoomeva,Caldas,Colombia,Vivienda,223.0,1,223.0,3739.71
+2026-12-01,Bancoomeva,Caquetá,Colombia,Consumo,135.81,33,135.81,3414.9336
+2026-12-01,Bancoomeva,Cauca,Colombia,Comercial ordinario,122.58,1,122.58,2612.2224
+2026-12-01,Bancoomeva,Cauca,Colombia,Consumo,412.97,46,412.97,9587.6595
+2026-12-01,Bancoomeva,Cesar,Colombia,Consumo,470.13,22,470.13,10495.4236
+2026-12-01,Bancoomeva,Córdoba,Colombia,Comercial ordinario,250.0,1,250.0,5167.5
+2026-12-01,Bancoomeva,Córdoba,Colombia,Consumo,231.18,20,231.18,5187.5677
+2026-12-01,Bancoomeva,Córdoba,Colombia,Vivienda,100.0,1,100.0,1525.0
+2026-12-01,Bancoomeva,Cundinamarca,Colombia,Consumo,380.67,18,380.67,9261.4693
+2026-12-01,Bancoomeva,Chocó,Colombia,Consumo,229.57,22,229.57,5885.7242
+2026-12-01,Bancoomeva,Huila,Colombia,Comercial ordinario,300.0,1,300.0,5169.0
+2026-12-01,Bancoomeva,Huila,Colombia,Consumo,489.09,20,489.09,10720.9505
+2026-12-01,Bancoomeva,La Guajira,Colombia,Consumo,261.02,12,261.02,6686.1958
+2026-12-01,Bancoomeva,Magdalena,Colombia,Comercial ordinario,3000.0,1,3000.0,48090.0
+2026-12-01,Bancoomeva,Magdalena,Colombia,Consumo,191.94,14,191.94,5195.3595
+2026-12-01,Bancoomeva,Magdalena,Colombia,Vivienda,126.4,1,126.4,1736.736
+2026-12-01,Bancoomeva,Meta,Colombia,Consumo,759.3,24,759.3,20060.2865
+2026-12-01,Bancoomeva,Nariño,Colombia,Comercial ordinario,0.13,1,0.13,3.7602
+2026-12-01,Bancoomeva,Nariño,Colombia,Consumo,161.41,15,161.41,3302.8155
+2026-12-01,Bancoomeva,Norte de Santander,Colombia,Comercial ordinario,5.01,1,5.01,136.9573
+2026-12-01,Bancoomeva,Norte de Santander,Colombia,Consumo,625.23,43,625.23,15153.3013
+2026-12-01,Bancoomeva,Quindío,Colombia,Consumo,143.84,19,143.84,3276.682
+2026-12-01,Bancoomeva,Risaralda,Colombia,Consumo,356.07,24,356.07,8532.0991
+2026-12-01,Bancoomeva,Risaralda,Colombia,Vivienda,130.0,1,130.0,2143.7
+2026-12-01,Bancoomeva,Santander,Colombia,Comercial ordinario,1810.0,2,1810.0,38536.1
+2026-12-01,Bancoomeva,Santander,Colombia,Consumo,965.11,49,965.11,23274.9736
+2026-12-01,Bancoomeva,Sucre,Colombia,Consumo,206.08,15,206.08,5603.0596
+2026-12-01,Bancoomeva,Tolima,Colombia,Consumo,337.23,29,337.23,7515.0696
+2026-12-01,Bancoomeva,Valle del Cauca,Colombia,Comercial ordinario,25399.67,23,25399.67,455271.3476
+2026-12-01,Bancoomeva,Valle del Cauca,Colombia,Consumo,7523.33,474,7523.33,182567.6281
+2026-12-01,Bancoomeva,Valle del Cauca,Colombia,Vivienda,311.0,2,311.0,4806.42
+2026-12-01,Bancoomeva,Casanare,Colombia,Comercial ordinario,20.0,1,20.0,426.4
+2026-12-01,Bancoomeva,Casanare,Colombia,Consumo,420.15,24,420.15,9493.7562
+2026-12-01,Citibank,Antioquia,Colombia,Comercial ordinario,3463.58,34,2678.46,38196.3763
+2026-12-01,Citibank,Antioquia,Colombia,Comercial preferencial o corporativo,87224.98,51,87224.98,1582633.1118
+2026-12-01,Citibank,Atlántico,Colombia,Comercial ordinario,93.7,4,0.0,0.0
+2026-12-01,Citibank,Atlántico,Colombia,Comercial preferencial o corporativo,3200.0,1,3200.0,47712.0
+2026-12-01,Citibank,Bogotá D.C.,Colombia,Comercial ordinario,67468.14,564,52768.7,1208798.154
+2026-12-01,Citibank,Bogotá D.C.,Colombia,Comercial preferencial o corporativo,135603.07,319,135603.07,2041623.1986
+2026-12-01,Citibank,Bolívar,Colombia,Comercial ordinario,121.23,3,0.0,0.0
+2026-12-01,Citibank,Caldas,Colombia,Comercial ordinario,3.37,2,0.0,0.0
+2026-12-01,Citibank,Cundinamarca,Colombia,Comercial ordinario,5131.21,44,4736.21,90298.5582
+2026-12-01,Citibank,Cundinamarca,Colombia,Comercial preferencial o corporativo,4373.88,26,4373.88,69565.1804
+2026-12-01,Citibank,Valle del Cauca,Colombia,Comercial ordinario,9258.05,58,8858.95,188476.4589
+2026-12-01,Citibank,Valle del Cauca,Colombia,Comercial preferencial o corporativo,8448.82,59,8448.82,133785.6231
+2026-12-01,Coopcentral,Antioquia,Colombia,Comercial ordinario,8553.71,70,8553.71,131218.2426
+2026-12-01,Coopcentral,Antioquia,Colombia,Comercial preferencial o corporativo,9300.0,1,9300.0,131874.0
+2026-12-01,Coopcentral,Antioquia,Colombia,Consumo,48.85,48,48.85,963.0322
+2026-12-01,Coopcentral,Atlántico,Colombia,Comercial ordinario,674.29,16,674.29,10622.1453
+2026-12-01,Coopcentral,Atlántico,Colombia,Consumo,22.46,22,22.46,450.2381
+2026-12-01,Coopcentral,Bogotá D.C.,Colombia,Comercial ordinario,10919.47,68,10919.47,158695.4917
+2026-12-01,Coopcentral,Bogotá D.C.,Colombia,Consumo,366.65,87,366.65,6666.5536
+2026-12-01,Coopcentral,Bolívar,Colombia,Comercial ordinario,14.95,14,14.95,299.8101
+2026-12-01,Coopcentral,Bolívar,Colombia,Consumo,4.2,8,4.2,84.2942
+2026-12-01,Coopcentral,Boyacá,Colombia,Comercial ordinario,22.78,1,22.78,637.7657
+2026-12-01,Coopcentral,Boyacá,Colombia,Consumo,18.3,21,18.3,366.8954
+2026-12-01,Coopcentral,Caldas,Colombia,Comercial ordinario,18407.24,13,18407.24,248605.2907
+2026-12-01,Coopcentral,Caldas,Colombia,Consumo,45.46,13,45.46,781.0426
+2026-12-01,Coopcentral,Caquetá,Colombia,Comercial ordinario,3.24,1,3.24,64.9685
+2026-12-01,Coopcentral,Cauca,Colombia,Comercial ordinario,0.18,1,0.18,3.6671
+2026-12-01,Coopcentral,Cauca,Colombia,Consumo,2.68,8,2.68,53.7543
+2026-12-01,Coopcentral,Cesar,Colombia,Comercial ordinario,300.0,1,300.0,4908.0
+2026-12-01,Coopcentral,Cesar,Colombia,Consumo,0.05,1,0.05,1.0205
+2026-12-01,Coopcentral,Córdoba,Colombia,Comercial ordinario,0.65,3,0.65,12.9896
+2026-12-01,Coopcentral,Cundinamarca,Colombia,Comercial ordinario,32.2,12,32.2,645.6166
+2026-12-01,Coopcentral,Cundinamarca,Colombia,Consumo,17.85,45,17.85,357.9725
+2026-12-01,Coopcentral,Huila,Colombia,Comercial ordinario,145.11,21,145.11,3648.9405
+2026-12-01,Coopcentral,Huila,Colombia,Consumo,123.15,70,123.15,2469.1773
+2026-12-01,Coopcentral,La Guajira,Colombia,Comercial ordinario,0.42,4,0.42,8.3848
+2026-12-01,Coopcentral,Magdalena,Colombia,Comercial ordinario,2.43,1,2.43,48.7512
+2026-12-01,Coopcentral,Magdalena,Colombia,Consumo,1.41,1,1.41,28.1936
+2026-12-01,Coopcentral,Meta,Colombia,Comercial ordinario,16.24,14,16.24,325.5413
+2026-12-01,Coopcentral,Meta,Colombia,Consumo,9.49,4,9.49,190.25
+2026-12-01,Coopcentral,Nariño,Colombia,Comercial ordinario,520.06,4,520.06,7431.8902
+2026-12-01,Coopcentral,Nariño,Colombia,Consumo,2.0,1,2.0,40.0
+2026-12-01,Coopcentral,Norte de Santander,Colombia,Comercial ordinario,1485.61,16,1485.61,20322.2698
+2026-12-01,Coopcentral,Norte de Santander,Colombia,Consumo,6.11,16,6.11,122.4497
+2026-12-01,Coopcentral,Risaralda,Colombia,Comercial ordinario,308.19,11,308.19,4217.1215
+2026-12-01,Coopcentral,Risaralda,Colombia,Consumo,68.94,36,68.94,1292.6663
+2026-12-01,Coopcentral,Santander,Colombia,Comercial ordinario,878.68,76,878.68,14411.5578
+2026-12-01,Coopcentral,Santander,Colombia,Comercial preferencial o corporativo,7000.0,1,7000.0,103180.0
+2026-12-01,Coopcentral,Santander,Colombia,Consumo,405.55,246,405.55,7699.4647
+2026-12-01,Coopcentral,Tolima,Colombia,Comercial ordinario,27.82,19,27.82,557.7404
+2026-12-01,Coopcentral,Tolima,Colombia,Consumo,43.45,21,43.45,871.0823
+2026-12-01,Coopcentral,Valle del Cauca,Colombia,Comercial ordinario,1107.82,26,1107.82,17872.1787
+2026-12-01,Coopcentral,Valle del Cauca,Colombia,Consumo,15.55,35,15.55,311.6782
+2026-12-01,Coopcentral,Casanare,Colombia,Comercial ordinario,6370.0,2,6370.0,96435.3
+2026-12-01,Coopcentral,Casanare,Colombia,Consumo,0.0,1,0.0,0.0129
+2026-12-01,Coopcentral,Guainía,Colombia,Comercial ordinario,7.53,4,7.53,150.9697
+2026-12-01,Finandina,Antioquia,Colombia,Comercial ordinario,187.01,84,187.01,5174.5157
+2026-12-01,Finandina,Antioquia,Colombia,Consumo,23848.59,1931,23848.59,537403.3713
+2026-12-01,Finandina,Antioquia,Colombia,Crédito productivo,573.07,5,573.07,13742.448
+2026-12-01,Finandina,Atlántico,Colombia,Comercial ordinario,17.76,22,17.76,461.0458
+2026-12-01,Finandina,Atlántico,Colombia,Consumo,3899.43,395,3899.43,90818.6139
+2026-12-01,Finandina,Atlántico,Colombia,Crédito productivo,228.67,2,228.67,6923.5358
+2026-12-01,Finandina,Bogotá D.C.,Colombia,Comercial ordinario,1095.16,253,1095.16,28033.7996
+2026-12-01,Finandina,Bogotá D.C.,Colombia,Consumo,63985.33,2157,63985.33,1437635.687
+2026-12-01,Finandina,Bogotá D.C.,Colombia,Crédito productivo,865.73,12,865.73,19477.1477
+2026-12-01,Finandina,Bolívar,Colombia,Comercial ordinario,8.95,8,8.95,194.6006
+2026-12-01,Finandina,Bolívar,Colombia,Consumo,1824.05,171,1824.05,43808.3312
+2026-12-01,Finandina,Boyacá,Colombia,Comercial ordinario,0.53,5,0.53,15.3681
+2026-12-01,Finandina,Boyacá,Colombia,Consumo,1610.84,210,1610.84,37133.6929
+2026-12-01,Finandina,Caldas,Colombia,Comercial ordinario,16.37,6,16.37,477.283
+2026-12-01,Finandina,Caldas,Colombia,Consumo,641.71,152,641.71,14585.9871
+2026-12-01,Finandina,Caquetá,Colombia,Consumo,25.08,22,25.08,649.6897
+2026-12-01,Finandina,Cauca,Colombia,Comercial ordinario,0.61,3,0.61,17.7906
+2026-12-01,Finandina,Cauca,Colombia,Consumo,310.85,101,310.85,7977.6475
+2026-12-01,Finandina,Cauca,Colombia,Crédito productivo,175.34,2,175.34,4420.7746
+2026-12-01,Finandina,Cesar,Colombia,Consumo,843.22,86,843.22,18769.7949
+2026-12-01,Finandina,Córdoba,Colombia,Comercial ordinario,0.99,2,0.99,28.2272
+2026-12-01,Finandina,Córdoba,Colombia,Consumo,1170.24,105,1170.24,26249.9201
+2026-12-01,Finandina,Cundinamarca,Colombia,Comercial ordinario,165.82,71,165.82,4778.9513
+2026-12-01,Finandina,Cundinamarca,Colombia,Consumo,10783.28,1423,10783.28,248018.5197
+2026-12-01,Finandina,Cundinamarca,Colombia,Crédito productivo,350.29,4,350.29,10438.904
+2026-12-01,Finandina,Chocó,Colombia,Consumo,1.25,6,1.25,36.1746
+2026-12-01,Finandina,Huila,Colombia,Comercial ordinario,0.89,4,0.89,25.9424
+2026-12-01,Finandina,Huila,Colombia,Consumo,1888.42,238,1888.42,41440.3326
+2026-12-01,Finandina,La Guajira,Colombia,Consumo,8.91,15,8.91,259.3544
+2026-12-01,Finandina,Magdalena,Colombia,Comercial ordinario,0.97,4,0.97,28.2318
+2026-12-01,Finandina,Magdalena,Colombia,Consumo,1441.44,116,1441.44,33097.0397
+2026-12-01,Finandina,Meta,Colombia,Comercial ordinario,21.0,30,21.0,579.1362
+2026-12-01,Finandina,Meta,Colombia,Consumo,4957.81,565,4957.81,121508.8967
+2026-12-01,Finandina,Nariño,Colombia,Comercial ordinario,0.2,2,0.2,5.7206
+2026-12-01,Finandina,Nariño,Colombia,Consumo,971.53,99,971.53,22023.5051
+2026-12-01,Finandina,Norte de Santander,Colombia,Comercial ordinario,0.26,4,0.26,7.3709
+2026-12-01,Finandina,Norte de Santander,Colombia,Consumo,1817.15,235,1817.15,40558.4265
+2026-12-01,Finandina,Quindío,Colombia,Comercial ordinario,11.44,7,11.44,334.7897
+2026-12-01,Finandina,Quindío,Colombia,Consumo,1488.65,163,1488.65,35850.1079
+2026-12-01,Finandina,Quindío,Colombia,Crédito productivo,59.2,1,59.2,1107.632
+2026-12-01,Finandina,Risaralda,Colombia,Comercial ordinario,27.04,12,27.04,641.5596
+2026-12-01,Finandina,Risaralda,Colombia,Consumo,2502.67,335,2502.67,60941.8717
+2026-12-01,Finandina,Santander,Colombia,Comercial ordinario,7.9,23,7.9,228.8518
+2026-12-01,Finandina,Santander,Colombia,Consumo,4553.24,641,4553.24,109323.2424
+2026-12-01,Finandina,Sucre,Colombia,Consumo,121.38,28,121.38,3162.1138
+2026-12-01,Finandina,Tolima,Colombia,Comercial ordinario,3.1,13,3.1,82.8598
+2026-12-01,Finandina,Tolima,Colombia,Consumo,3830.29,525,3830.29,88426.1455
+2026-12-01,Finandina,Valle del Cauca,Colombia,Comercial ordinario,180.74,37,180.74,3998.9022
+2026-12-01,Finandina,Valle del Cauca,Colombia,Consumo,15023.45,1129,15023.45,339609.6586
+2026-12-01,Finandina,Valle del Cauca,Colombia,Crédito productivo,126.68,2,126.68,3207.5202
+2026-12-01,Finandina,Arauca,Colombia,Comercial ordinario,0.07,1,0.07,2.0638
+2026-12-01,Finandina,Arauca,Colombia,Consumo,1.06,5,1.06,31.0325
+2026-12-01,Finandina,Casanare,Colombia,Comercial ordinario,7.0,1,7.0,204.89
+2026-12-01,Finandina,Casanare,Colombia,Consumo,1524.9,149,1524.9,35058.2469
+2026-12-01,Finandina,Putumayo,Colombia,Consumo,0.86,3,0.86,24.8002
+2026-12-01,Finandina,Amazonas,Colombia,Consumo,0.02,1,0.02,0.7057
+2026-12-01,Finandina,Guaviare,Colombia,Consumo,6.59,7,6.59,191.5247
+2026-12-01,Finandina,Vichada,Colombia,Consumo,0.8,1,0.8,23.416
+2026-12-01,Itaú,Antioquia,Colombia,Comercial ordinario,956147.39,217,955924.35,15709714.8492
+2026-12-01,Itaú,Antioquia,Colombia,Consumo,77.13,38,8.29,240.2705
+2026-12-01,Itaú,Atlántico,Colombia,Comercial ordinario,16143.71,147,15911.36,256453.6097
+2026-12-01,Itaú,Atlántico,Colombia,Consumo,112.82,18,2.86,83.6138
+2026-12-01,Itaú,Bogotá D.C.,Colombia,Comercial ordinario,491835.44,994,488000.53,7992952.8518
+2026-12-01,Itaú,Bogotá D.C.,Colombia,Consumo,1403.13,144,191.0,5534.3914
+2026-12-01,Itaú,Bolívar,Colombia,Comercial ordinario,6721.19,72,6622.97,114330.9333
+2026-12-01,Itaú,Bolívar,Colombia,Consumo,64.65,22,8.12,236.4758
+2026-12-01,Itaú,Boyacá,Colombia,Comercial ordinario,2003.69,8,1999.18,58496.1339
+2026-12-01,Itaú,Boyacá,Colombia,Consumo,1.27,3,0.0,0.0
+2026-12-01,Itaú,Caldas,Colombia,Comercial ordinario,70.72,7,67.79,1753.3491
+2026-12-01,Itaú,Caldas,Colombia,Consumo,1.08,2,0.0,0.0
+2026-12-01,Itaú,Cauca,Colombia,Comercial ordinario,137.84,4,136.78,2013.0006
+2026-12-01,Itaú,Cauca,Colombia,Consumo,0.8,1,0.0,0.0
+2026-12-01,Itaú,Cesar,Colombia,Comercial ordinario,1.98,4,0.0,0.0
+2026-12-01,Itaú,Cesar,Colombia,Consumo,0.2,1,0.0,0.0
+2026-12-01,Itaú,Córdoba,Colombia,Comercial ordinario,1072.66,5,1072.0,20432.22
+2026-12-01,Itaú,Córdoba,Colombia,Consumo,0.32,1,0.0,0.0
+2026-12-01,Itaú,Cundinamarca,Colombia,Comercial ordinario,2928.46,84,2845.83,39853.3145
+2026-12-01,Itaú,Cundinamarca,Colombia,Consumo,42.26,30,1.23,35.9395
+2026-12-01,Itaú,Huila,Colombia,Comercial ordinario,2.48,2,0.0,0.0
+2026-12-01,Itaú,La Guajira,Colombia,Comercial ordinario,1.73,3,0.0,0.0
+2026-12-01,Itaú,La Guajira,Colombia,Consumo,0.51,1,0.0,0.0
+2026-12-01,Itaú,Magdalena,Colombia,Comercial ordinario,22.5,6,1.0,28.33
+2026-12-01,Itaú,Magdalena,Colombia,Consumo,1.79,3,1.0,28.33
+2026-12-01,Itaú,Nariño,Colombia,Comercial ordinario,20.18,5,0.0,0.0
+2026-12-01,Itaú,Nariño,Colombia,Consumo,1.01,1,0.0,0.0
+2026-12-01,Itaú,Norte de Santander,Colombia,Comercial ordinario,1.89,2,0.0,0.0
+2026-12-01,Itaú,Quindío,Colombia,Comercial ordinario,2067.86,11,2067.02,30880.4911
+2026-12-01,Itaú,Quindío,Colombia,Consumo,0.84,2,0.0,0.0
+2026-12-01,Itaú,Risaralda,Colombia,Comercial ordinario,317.33,9,314.27,4553.2643
+2026-12-01,Itaú,Risaralda,Colombia,Consumo,2.62,4,0.0,0.0
+2026-12-01,Itaú,Santander,Colombia,Comercial ordinario,2194.53,37,2169.97,37246.9576
+2026-12-01,Itaú,Santander,Colombia,Consumo,12.1,8,0.0,0.0
+2026-12-01,Itaú,Tolima,Colombia,Comercial ordinario,1.75,5,0.0,0.0
+2026-12-01,Itaú,Tolima,Colombia,Consumo,0.28,1,0.0,0.0
+2026-12-01,Itaú,Valle del Cauca,Colombia,Comercial ordinario,23343.27,133,23159.51,400318.3425
+2026-12-01,Itaú,Valle del Cauca,Colombia,Consumo,27.2,19,6.5,187.9328
+2026-12-01,Itaú,Casanare,Colombia,Comercial ordinario,2.21,4,0.0,0.0
+2026-12-01,Itaú,Casanare,Colombia,Consumo,0.51,1,0.0,0.0
+2026-12-01,Lulo Bank,Antioquia,Colombia,Comercial ordinario,2076.44,13,2076.44,35121.1186
+2026-12-01,Lulo Bank,Antioquia,Colombia,Consumo,7608.79,1599,6213.29,146217.781
+2026-12-01,Lulo Bank,Atlántico,Colombia,Consumo,988.24,430,699.7,17281.1325
+2026-12-01,Lulo Bank,Bogotá D.C.,Colombia,Comercial ordinario,696.91,14,696.91,14000.2113
+2026-12-01,Lulo Bank,Bogotá D.C.,Colombia,Consumo,24417.17,1213,19289.02,449625.3833
+2026-12-01,Lulo Bank,Bolívar,Colombia,Consumo,573.2,244,443.96,10614.7321
+2026-12-01,Lulo Bank,Boyacá,Colombia,Consumo,754.67,354,602.43,14422.8642
+2026-12-01,Lulo Bank,Caldas,Colombia,Consumo,366.4,179,291.25,6787.1492
+2026-12-01,Lulo Bank,Caquetá,Colombia,Consumo,60.77,30,46.98,1186.7738
+2026-12-01,Lulo Bank,Cauca,Colombia,Consumo,264.29,146,195.89,4704.2234
+2026-12-01,Lulo Bank,Cesar,Colombia,Consumo,241.72,110,207.8,4938.7772
+2026-12-01,Lulo Bank,Córdoba,Colombia,Consumo,181.28,137,131.66,3247.4794
+2026-12-01,Lulo Bank,Cundinamarca,Colombia,Consumo,4107.46,1350,3306.87,78714.6838
+2026-12-01,Lulo Bank,Chocó,Colombia,Consumo,14.41,25,9.51,269.4799
+2026-12-01,Lulo Bank,Huila,Colombia,Consumo,434.92,170,347.2,8089.3559
+2026-12-01,Lulo Bank,La Guajira,Colombia,Consumo,67.08,77,42.96,1177.6314
+2026-12-01,Lulo Bank,Magdalena,Colombia,Consumo,211.01,148,150.87,3714.4818
+2026-12-01,Lulo Bank,Meta,Colombia,Consumo,357.94,173,288.14,6787.3005
+2026-12-01,Lulo Bank,Nariño,Colombia,Consumo,294.25,163,216.24,5093.5248
+2026-12-01,Lulo Bank,Norte de Santander,Colombia,Consumo,311.04,160,230.55,5221.7271
+2026-12-01,Lulo Bank,Quindío,Colombia,Consumo,184.49,138,136.26,3162.1676
+2026-12-01,Lulo Bank,Risaralda,Colombia,Comercial ordinario,500.0,1,500.0,8770.0
+2026-12-01,Lulo Bank,Risaralda,Colombia,Consumo,467.07,257,364.9,8478.1733
+2026-12-01,Lulo Bank,Santander,Colombia,Consumo,1382.82,593,1082.0,25894.5378
+2026-12-01,Lulo Bank,Sucre,Colombia,Consumo,138.16,103,115.89,2596.9477
+2026-12-01,Lulo Bank,Tolima,Colombia,Consumo,403.75,219,301.73,7300.8253
+2026-12-01,Lulo Bank,Valle del Cauca,Colombia,Comercial ordinario,5043.14,18,5043.14,87427.7792
+2026-12-01,Lulo Bank,Valle del Cauca,Colombia,Consumo,3087.13,983,2407.53,56895.3142
+2026-12-01,Lulo Bank,Arauca,Colombia,Consumo,11.31,23,8.9,208.0155
+2026-12-01,Lulo Bank,Casanare,Colombia,Consumo,135.42,88,103.08,2460.1475
+2026-12-01,Lulo Bank,Putumayo,Colombia,Consumo,53.45,49,47.1,1120.557
+2026-12-01,Lulo Bank,San Andrés,Colombia,Consumo,14.2,15,8.6,213.6641
+2026-12-01,Lulo Bank,Amazonas,Colombia,Consumo,5.41,11,2.03,59.1897
+2026-12-01,Lulo Bank,Guainía,Colombia,Consumo,2.98,5,0.82,23.9288
+2026-12-01,Lulo Bank,Guaviare,Colombia,Consumo,4.47,9,3.4,89.201
+2026-12-01,Lulo Bank,Vaupés,Colombia,Consumo,0.26,3,0.02,0.5234
+2026-12-01,Lulo Bank,Vichada,Colombia,Consumo,3.71,3,2.76,80.6467
+2026-12-01,Mibanco,Antioquia,Colombia,Comercial ordinario,77.48,14,77.48,2186.5739
+2026-12-01,Mibanco,Antioquia,Colombia,Crédito productivo,17478.5,1529,17478.5,843052.0173
+2026-12-01,Mibanco,Atlántico,Colombia,Crédito productivo,1320.88,121,1320.88,64531.724
+2026-12-01,Mibanco,Bogotá D.C.,Colombia,Comercial ordinario,678.87,22,678.87,15510.0221
+2026-12-01,Mibanco,Bogotá D.C.,Colombia,Crédito productivo,21231.16,963,21231.16,800197.6493
+2026-12-01,Mibanco,Bolívar,Colombia,Comercial ordinario,11.0,1,11.0,308.0
+2026-12-01,Mibanco,Bolívar,Colombia,Crédito productivo,2356.42,216,2356.42,118943.0188
+2026-12-01,Mibanco,Boyacá,Colombia,Comercial ordinario,116.35,6,116.35,3364.9725
+2026-12-01,Mibanco,Boyacá,Colombia,Crédito productivo,9900.08,690,9900.08,420793.1454
+2026-12-01,Mibanco,Caldas,Colombia,Crédito productivo,1596.12,174,1596.12,81772.8068
+2026-12-01,Mibanco,Caquetá,Colombia,Crédito productivo,746.96,113,746.96,43023.285
+2026-12-01,Mibanco,Cauca,Colombia,Crédito productivo,3379.35,432,3379.35,180664.38
+2026-12-01,Mibanco,Cesar,Colombia,Crédito productivo,1160.95,155,1160.95,56669.8215
+2026-12-01,Mibanco,Córdoba,Colombia,Comercial ordinario,150.0,2,150.0,3640.0
+2026-12-01,Mibanco,Córdoba,Colombia,Crédito productivo,2248.81,312,2248.81,121706.4252
+2026-12-01,Mibanco,Cundinamarca,Colombia,Comercial ordinario,188.9,11,188.9,4944.515
+2026-12-01,Mibanco,Cundinamarca,Colombia,Crédito productivo,10856.16,790,10856.16,453312.6229
+2026-12-01,Mibanco,Chocó,Colombia,Comercial ordinario,6.0,1,6.0,167.94
+2026-12-01,Mibanco,Chocó,Colombia,Crédito productivo,540.17,43,540.17,27496.8242
+2026-12-01,Mibanco,Huila,Colombia,Comercial ordinario,103.1,4,103.1,2949.88
+2026-12-01,Mibanco,Huila,Colombia,Crédito productivo,4918.99,561,4918.99,243593.9753
+2026-12-01,Mibanco,La Guajira,Colombia,Comercial ordinario,2.1,1,2.1,58.8
+2026-12-01,Mibanco,La Guajira,Colombia,Crédito productivo,1065.09,108,1065.09,48717.8702
+2026-12-01,Mibanco,Magdalena,Colombia,Crédito productivo,527.02,77,527.02,31396.1837
+2026-12-01,Mibanco,Meta,Colombia,Comercial ordinario,5.25,1,5.25,130.725
+2026-12-01,Mibanco,Meta,Colombia,Crédito productivo,1805.85,260,1805.85,92554.4314
+2026-12-01,Mibanco,Nariño,Colombia,Comercial ordinario,380.0,2,380.0,7094.4
+2026-12-01,Mibanco,Nariño,Colombia,Crédito productivo,9443.44,923,9443.44,429477.7736
+2026-12-01,Mibanco,Norte de Santander,Colombia,Comercial ordinario,3.0,1,3.0,86.85
+2026-12-01,Mibanco,Norte de Santander,Colombia,Crédito productivo,761.39,61,761.39,33129.455
+2026-12-01,Mibanco,Quindío,Colombia,Comercial ordinario,44.5,2,44.5,1108.0
+2026-12-01,Mibanco,Quindío,Colombia,Crédito productivo,881.77,132,881.77,45279.571
+2026-12-01,Mibanco,Risaralda,Colombia,Crédito productivo,1599.62,145,1599.62,74420.9722
+2026-12-01,Mibanco,Santander,Colombia,Comercial ordinario,164.05,9,164.05,4120.1225
+2026-12-01,Mibanco,Santander,Colombia,Crédito productivo,5809.31,660,5809.31,274343.5949
+2026-12-01,Mibanco,Sucre,Colombia,Crédito productivo,794.8,123,794.8,42894.2727
+2026-12-01,Mibanco,Tolima,Colombia,Comercial ordinario,127.54,5,127.54,3692.2251
+2026-12-01,Mibanco,Tolima,Colombia,Crédito productivo,4440.24,453,4440.24,214822.6034
+2026-12-01,Mibanco,Valle del Cauca,Colombia,Comercial ordinario,239.23,9,239.23,6652.5135
+2026-12-01,Mibanco,Valle del Cauca,Colombia,Crédito productivo,9985.01,1013,9985.01,491936.3848
+2026-12-01,Mibanco,Arauca,Colombia,Crédito productivo,565.97,60,565.97,25455.748
+2026-12-01,Mibanco,Casanare,Colombia,Comercial ordinario,5.2,1,5.2,145.6
+2026-12-01,Mibanco,Casanare,Colombia,Crédito productivo,593.36,88,593.36,32316.3898
+2026-12-01,Mibanco,Putumayo,Colombia,Crédito productivo,1494.39,171,1494.39,79197.4912
